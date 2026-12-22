@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-14",
+ "dateLabel": "2026년 12월 14일",
+ "sceneDir": "img/2026/20261214",
+ "sources": [
+  {
+   "name": "국제신문",
+   "url": "https://kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261213.99099004174"
+  },
+  {
+   "name": "동아 EV라운지",
+   "url": "https://evlounge.donga.com/FOREV/article/all/20261213/135189646/2"
+  },
+  {
+   "name": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612131112403935"
+  },
+  {
+   "name": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites/"
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+  },
+  {
+   "name": "ElekHub",
+   "url": "https://elekhub.com/news/uk-chinese-ev-tariffs-zev-mandate-december-2026"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 안전",
+   "title": "카리프트 지하주차장, 전기차 충전기 제한",
+   "p2": "기후에너지환경부는 자동차용 엘리베이터로만 연결되는 지하주차장에 전기차 충전장치 설치를 제한하기로 했습니다. 12월 14일 위원회에서 71건 안건을 심의합니다.",
+   "stats": [
+    "심의 안건 <b>71건</b>",
+    "대상 <b>카리프트 전용</b>"
+   ],
+   "p3": "화재나 정전으로 카리프트가 멈추면 차량 대피와 소방 진입이 막힐 수 있습니다. 일반 지하주차장은 비상계단·승강기에서 3m 이상 떨어뜨리는 기준이 있습니다.",
+   "bars": [
+    [
+     "심의 안건",
+     71,
+     "71건"
+    ]
+   ],
+   "p4": "충전 편의보다 소방 접근이 먼저입니다. 설치 장소의 대피 동선부터 확인해야 합니다."
+  },
+  {
+   "tag": "국내 · 자율주행",
+   "title": "상암서 운전석 비운 레벨4 택시 달린다",
+   "p2": "12월 15일부터 서울 상암 디지털미디어시티에서 운전석을 비운 레벨4 무인 자율주행택시가 시민을 태웁니다. 국내 처음입니다.",
+   "stats": [
+    "시작 <b>12월 15일</b>",
+    "레벨 <b>4</b>"
+   ],
+   "p3": "라이드플럭스 시스템을 얹은 제네시스 GV80 1대로 시작해 이달 중 1대를 추가합니다. 평일 오전 10시부터 오후 5시까지 셔클 앱으로 무료 호출합니다.",
+   "bars": [
+    [
+     "운행 시간",
+     70,
+     "7시간"
+    ]
+   ],
+   "p4": "초기에는 조수석에 시험운전자가 탑니다. 무인 운행일수록 비상 정지와 원격 대응 훈련이 중요합니다."
+  },
+  {
+   "tag": "국내 · 수소",
+   "title": "넥쏘, 수소 한 번으로 1,468.950km 달렸다",
+   "p2": "현대차 디 올 뉴 넥쏘가 수소 1회 충전으로 1,468.950km를 달려 기네스 세계기록을 세웠습니다. 종전 기록보다 108.572km 깁니다.",
+   "stats": [
+    "기록 <b>1,468.950km</b>",
+    "종전 대비 <b>+108.572km</b>"
+   ],
+   "p3": "양산형 넥쏘 3대 모두 종전 기록 1,360.378km를 넘었습니다. 국내 공인 주행가능거리 720km의 두 배를 웃도는 수치입니다.",
+   "bars": [
+    [
+     "넥쏘",
+     100,
+     "1,469km"
+    ],
+    [
+     "종전 기록",
+     93,
+     "1,360km"
+    ]
+   ],
+   "p4": "장거리 기록은 연료전지와 에너지 관리의 합입니다. 충전 인프라와 안전 점검이 함께 가야 합니다."
+  },
+  {
+   "tag": "해외 · 충전",
+   "title": "니오, 중국 충전·교환 거점 1만 곳 돌파",
+   "p2": "니오의 중국 충전·배터리 교환 거점이 12월 10일 1만 곳에 도달했습니다. 우한에서 1만 번째 거점이 문을 열었습니다.",
+   "stats": [
+    "전체 <b>10,000곳</b>",
+    "교환 <b>4,346곳</b>"
+   ],
+   "p3": "교환 거점 4,346곳과 충전 거점 5,654곳, 충전기 33,053기로 구성됩니다. 누적 충전·교환 서비스는 2억 3,800만 건을 넘었습니다.",
+   "bars": [
+    [
+     "교환 거점",
+     43,
+     "4,346곳"
+    ],
+    [
+     "충전 거점",
+     57,
+     "5,654곳"
+    ]
+   ],
+   "p4": "교환은 기다림을 줄이지만 배터리 표준과 안전 검사가 핵심입니다. 거점 수만큼 운영 품질이 중요합니다."
+  },
+  {
+   "tag": "해외 · 자율주행",
+   "title": "리비안, 월 49.99달러 자율주행으로 승부",
+   "p2": "리비안은 손을 떼고 도심과 고속도로를 달리는 Point to Point를 얼리 액세스 고객부터 배포합니다. Autonomy+는 월 49.99달러입니다.",
+   "stats": [
+    "월 <b>49.99달러</b>",
+    "확대 <b>2027년 중반</b>"
+   ],
+   "p3": "시험 성공으로 우버의 2억 5,000만 달러 투자가 열립니다. R2 기반 로보택시 D2는 2028년 우버 네트워크에서 상업 운행을 시작합니다.",
+   "bars": [
+    [
+     "우버 투자",
+     25,
+     "$250M"
+    ]
+   ],
+   "p4": "손을 떼도 눈은 도로에 있어야 합니다. 감독형 자율주행의 책임 경계를 분명히 해야 합니다."
+  },
+  {
+   "tag": "해외 · 정책",
+   "title": "영국, 중국산 전기차 관세 인상 검토 보도",
+   "p2": "영국이 중국산 전기차 수입 관세 인상을 검토하고 있다고 파이낸셜타임스가 보도했습니다. 12월 14일 주 발표 가능성이 거론됩니다.",
+   "stats": [
+    "현재 관세 <b>10%</b>",
+    "발표 <b>미확정</b>"
+   ],
+   "p3": "같은 패키지에서 2030년 무공해차 판매 목표를 80%에서 약 60%로 낮추는 방안도 거론됩니다. 아직 공식 발표는 없습니다.",
+   "bars": [
+    [
+     "2030 목표",
+     80,
+     "80%"
+    ],
+    [
+     "검토안",
+     60,
+     "약 60%"
+    ]
+   ],
+   "p4": "보도와 확정 정책을 구분해야 합니다. 관세와 판매 목표가 함께 바뀌면 가격 전략도 달라집니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Safety",
+   "title": "Korea to Restrict EV Chargers in Car-Lift Basements",
+   "p2": "The climate and energy ministry will restrict EV charger installation in basement car parks reachable only by car lift. A committee reviews 71 agenda items on December 14.",
+   "stats": [
+    "Agenda <b>71 items</b>",
+    "Scope <b>car-lift only</b>"
+   ],
+   "p3": "If fire or a blackout stops the car lift, vehicle escape and firefighter entry can be blocked. Ordinary basements already keep chargers at least 3 m from emergency stairs and lifts.",
+   "bars": [
+    [
+     "Agenda items",
+     71,
+     "71"
+    ]
+   ],
+   "p4": "Firefighter access comes before charging convenience. Check the escape route before installing."
+  },
+  {
+   "tag": "Korea · Autonomy",
+   "title": "Seoul's First Driverless Level 4 Taxi Starts in Sangam",
+   "p2": "From December 15, a Level 4 driverless taxi with an empty driver seat carries passengers in Sangam Digital Media City, Seoul — a first for Korea.",
+   "stats": [
+    "Starts <b>Dec 15</b>",
+    "Level <b>4</b>"
+   ],
+   "p3": "It starts with one Genesis GV80 carrying RideFlux's system, with a second car added this month. Rides are free on weekdays from 10 a.m. to 5 p.m. via the Shucle app.",
+   "bars": [
+    [
+     "Service hours",
+     70,
+     "7 hours"
+    ]
+   ],
+   "p4": "A test driver rides in the passenger seat at first. Emergency stops and remote response drills matter most."
+  },
+  {
+   "tag": "Korea · Hydrogen",
+   "title": "Nexo Drives 1,468.950 km on One Hydrogen Fill",
+   "p2": "Hyundai's all-new Nexo drove 1,468.950 km on one hydrogen fill to set a Guinness World Record, 108.572 km beyond the previous mark.",
+   "stats": [
+    "Record <b>1,468.950 km</b>",
+    "Margin <b>+108.572 km</b>"
+   ],
+   "p3": "All three production Nexo cars beat the previous record of 1,360.378 km. The distance is more than double the Korean certified range of 720 km.",
+   "bars": [
+    [
+     "Nexo",
+     100,
+     "1,469 km"
+    ],
+    [
+     "Previous",
+     93,
+     "1,360 km"
+    ]
+   ],
+   "p4": "The record is fuel cells plus energy management. Charging infrastructure and safety checks must follow."
+  },
+  {
+   "tag": "Global · Charging",
+   "title": "Nio Passes 10,000 Charging and Swap Stations in China",
+   "p2": "Nio's charging and battery-swap network in China reached 10,000 stations on December 10, when the milestone site opened in Wuhan.",
+   "stats": [
+    "Total <b>10,000</b>",
+    "Swap <b>4,346</b>"
+   ],
+   "p3": "The network holds 4,346 swap stations, 5,654 charging stations and 33,053 chargers. Cumulative charging and swap services pass 238 million.",
+   "bars": [
+    [
+     "Swap sites",
+     43,
+     "4,346"
+    ],
+    [
+     "Charging sites",
+     57,
+     "5,654"
+    ]
+   ],
+   "p4": "Swapping cuts waiting, but battery standards and safety inspection are the core. Quality must match count."
+  },
+  {
+   "tag": "Global · Autonomy",
+   "title": "Rivian Bets on $49.99-a-Month Hands-Free Driving",
+   "p2": "Rivian is rolling out Point to Point, hands-free driving on city streets and highways, to early-access customers first. Autonomy+ costs $49.99 a month.",
+   "stats": [
+    "Monthly <b>$49.99</b>",
+    "Broader <b>mid-2027</b>"
+   ],
+   "p3": "Successful testing unlocks a $250 million Uber investment. The R2-based D2 robotaxi starts commercial service on Uber's network in 2028.",
+   "bars": [
+    [
+     "Uber tranche",
+     25,
+     "$250M"
+    ]
+   ],
+   "p4": "Hands off still means eyes on the road. The responsibility line for supervised autonomy must stay clear."
+  },
+  {
+   "tag": "Global · Policy",
+   "title": "UK Reportedly Weighs Higher Tariffs on Chinese EVs",
+   "p2": "Britain is close to agreeing higher import tariffs on Chinese-built electric cars, the Financial Times reported, with an announcement possible in the week of December 14.",
+   "stats": [
+    "Current duty <b>10%</b>",
+    "Status <b>unconfirmed</b>"
+   ],
+   "p3": "The same package may cut the 2030 zero-emission sales target from 80% to about 60%. Nothing has been formally announced yet.",
+   "bars": [
+    [
+     "2030 target",
+     80,
+     "80%"
+    ],
+    [
+     "Proposal",
+     60,
+     "about 60%"
+    ]
+   ],
+   "p4": "Separate reporting from settled policy. If tariffs and targets move together, pricing strategy changes too."
+  }
+ ]
+}

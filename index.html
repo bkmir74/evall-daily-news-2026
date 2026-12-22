@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="comic-version" content="20261222-1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>EVall Daily EV News Comic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f0; --ink:#14201a; --muted:#5b6b62; --line:#d7e0da;
+  --green:#009444; --blue:#1b3fae; --teal:#0a7d8c; --paper:#ffffff;
+  --chip:#ffffff; --accent-soft:#e7f4ec;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101613;--ink:#e8f0ea;--muted:#9db3a6;--line:#2a3630;--chip:#1a231e;--accent-soft:#17301f}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans KR",-apple-system,"Segoe UI",sans-serif;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:18px 14px 48px}
+.date-line{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;margin:4px 2px 12px}
+.date-line .d{font-size:22px;font-weight:900;letter-spacing:-.02em}
+.date-line .s{color:var(--muted);font-size:13.5px;font-weight:500}
+nav.bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 10px;
+  border-bottom:1px solid var(--line)}
+.nav-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.date-pick{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--muted)}
+.date-pick select{min-height:40px;padding:8px 10px;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--chip);color:var(--ink);font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
+.filter{display:flex;gap:6px}
+.filter button{min-height:40px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);
+  background:var(--chip);color:var(--ink);font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.jumps{display:flex;flex-wrap:wrap;gap:6px}
+.jumps a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:8px;
+  background:var(--chip);border:1px solid var(--line);text-decoration:none;font-size:13px;font-weight:700}
+.jumps a.en{color:var(--blue)}
+@media (prefers-color-scheme:dark){.jumps a.en{color:#8fb0ff}}
+.jumps a:active{background:var(--accent-soft)}
+h2.lang{font-size:20px;font-weight:900;margin:34px 2px 4px;letter-spacing:-.02em}
+.lang-sub{color:var(--muted);font-size:13.5px;margin:0 2px 14px}
+.index-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+@media(max-width:640px){.index-grid{grid-template-columns:repeat(2,1fr)}}
+.idx{display:block;background:var(--chip);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none}
+.idx img{width:100%;aspect-ratio:619/690;object-fit:cover;object-position:center 22%;display:block}
+.idx .t{padding:9px 11px 11px}
+.idx .code{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--green)}
+.idx.en .code{color:var(--blue)}
+.idx .name{font-size:13.5px;font-weight:700;line-height:1.35;margin-top:2px;word-break:keep-all}
+
+/* ---- comic card: STANDARD GEOMETRY, identical to the review cards ----
+   Review card = 1344x1792, margin 44, header/title area to y=320,
+   2x2 panels of 619x690 with 18 gap. Every length below is in cqw
+   (1cqw = 1% of the card width, 1344 card px; panel-internal lengths
+   use panel cqw, 619 card px), so the space
+   card is a uniformly scaled copy of the review card at any width:
+   panel 619/1344=46.06cqw wide, aspect-ratio 619/690, gap 18/1256.
+   Do NOT reintroduce fixed px heights/min-heights or font clamps here:
+   that is what stretched panels vertically and pushed faces down
+   (2026-12-17). Scene images for standard days are pre-cropped to the
+   exact panel aspect (assets/<date>/panel-ko|panel-en/, 1238x1380)
+   and rendered full-bleed, so no object-fit crop can move a face. */
+.comic{background:var(--paper);color:#111;border-radius:6px;margin:0 auto 34px;max-width:760px;container-type:inline-size;
+  box-shadow:0 6px 28px rgba(10,30,18,.14);scroll-margin-top:196px}
+.card-inner{padding:2.98cqw 3.27cqw 1.04cqw}
+.comic-head{display:flex;align-items:flex-start;gap:1.04cqw}
+.comic-head img.logo{width:34.97cqw;height:auto;display:block}
+.comic-head .meta{margin-left:auto;text-align:right;font-size:1.86cqw;font-weight:700;color:#6a7a70;line-height:1.36}
+.comic h3{margin:2.83cqw 0 0;height:12.65cqw;display:flex;align-items:center;justify-content:center;
+  text-align:center;font-size:4.11cqw;font-weight:900;letter-spacing:-.02em;line-height:1.28;word-break:keep-all}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:1.34cqw}
+.panel{border:max(1.5px,.3cqw) solid #111;border-radius:.45cqw;overflow:hidden;position:relative;
+  aspect-ratio:619/690;display:flex;flex-direction:column;background:#e8f3fb;container-type:inline-size}
+.panel.alt{background:#fdf3d8}
+.panel.expert{background:#e2f2e6}
+/* panel 1: establishing scene only — no bubble, no caption, no label */
+.panel.photo{padding:0;background:#dfe7e2}
+.panel img.scene-img{width:100%;height:100%;object-fit:cover;object-position:center 22%;
+  display:block;position:absolute;inset:0}
+/* standard days: pre-cropped panel-aspect scenes, full-bleed, zero crop */
+.panel.std img.scene-img{object-fit:fill;object-position:center}
+/* panels 2-4 speech bubble: card coords bx=16 by=14 bw=587 of panel 619,
+   text 29px/40px line on 547px inner width. In panel cqw (panel=100cqw):
+   left/right 2.58, top 2.26, padding 2.91/3.23/2.58, font 4.68, lh 1.38. */
+.speech{position:relative;z-index:2;background:#fff;border:max(1.5px,.65cqw) solid #111;border-radius:4.2cqw;
+  margin:2.26cqw 2.58cqw 0;padding:2.91cqw 3.23cqw 2.58cqw;font-size:4.68cqw;line-height:1.38;font-weight:600;word-break:keep-all}
+.panel.expert .speech{font-weight:800}
+/* standard days: bubble overlays the full-panel scene, exactly as the card */
+.panel.std .speech{position:absolute;left:2.58cqw;right:2.58cqw;top:2.26cqw;margin:0}
+/* tail: ONE continuous outlined shape with the bubble (Dec 21 fix —
+   tails looked detached, border broken at the base). SVG is 48x30 and
+   overlaps the bubble by its border thickness (.65cqw = 4 svg units):
+   white fill polygon covers the bubble's bottom border ONLY between
+   the two side strokes, and the side strokes start exactly on that
+   border line (y=4) with round caps, so outline flows bubble -> tail
+   with no gap and no border crossing the tail base. Apex 24 units
+   below the border, at the speaker face x (--tail-x, % of panel). */
+.tail{position:absolute;bottom:-4.2cqw;left:calc(var(--tail-x,29.1%) - 3.88cqw);
+  width:7.75cqw;height:4.85cqw;overflow:visible;pointer-events:none;z-index:3}
+/* legacy days (pre-standard): bubble above scene inside the same fixed
+   panel aspect, scene fills the remainder — their card layout. */
+.scene-wrap{flex:1;min-height:0;margin-top:4.2cqw;position:relative}
+.scene-wrap img.scene-img{object-position:28% 12%}
+.panel.alt .scene-wrap img.scene-img{object-position:72% 12%}
+.stats{display:flex;flex-wrap:wrap;gap:1.62cqw;margin-top:1.3cqw}
+.stat{background:#ffd83d;border:max(1px,.48cqw) solid #111;border-radius:1.62cqw;
+  padding:.65cqw 1.29cqw;font-size:4.04cqw;line-height:1.25;font-weight:900;white-space:nowrap}
+.comic[lang="en"] .stat{font-size:3.72cqw}
+.stat b{color:#b3001b}
+.bars{margin-top:.97cqw;display:grid;gap:.65cqw}
+.bar-row{display:grid;grid-template-columns:27.46cqw 1fr 25.04cqw;align-items:center;gap:1.94cqw;
+  font-size:3.88cqw;line-height:1.3;font-weight:700;white-space:nowrap}
+.comic[lang="en"] .bar-row{grid-template-columns:35.86cqw 1fr 25.04cqw}
+.bar-track{height:2.58cqw;background:#e3e3e3;border:max(1px,.32cqw) solid #111;border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--teal))}
+.panel.alt .bar-fill{background:linear-gradient(90deg,var(--blue),var(--teal))}
+.comic-foot{display:flex;flex-wrap:wrap;gap:.6cqw;align-items:center;margin-top:1.04cqw;
+  padding-top:.89cqw;border-top:1px solid #e3eae5}
+.comic-foot a.src{font-size:1.93cqw;font-weight:700;color:var(--teal);text-decoration:none;
+  display:inline-flex;align-items:center;min-height:2.68cqw;padding:.3cqw}
+.comic-foot .sp{flex:1}
+.btn{min-height:2.98cqw;padding:.6cqw 1.19cqw;border-radius:999px;border:1.5px solid #c9d6cd;background:#fff;
+  color:#14201a;font:inherit;font-size:1.71cqw;font-weight:800;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center}
+.btn:active{opacity:.75}
+@media(max-width:560px){
+  .comic{scroll-margin-top:248px}
+}
+@media print{nav.bar,.comic-foot,.index-grid{display:none}.comic{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="date-line">
+    <div class="d" id="dateTitle">2026년 12월 10일 · EV 뉴스 만화</div>
+    <div class="s">국내 3 + 해외 3 · 한국어 6편 / English 6</div>
+  </div>
+
+  <nav class="bar" aria-label="바로가기">
+    <div class="nav-row">
+      <label class="date-pick">날짜
+        <select id="dateSelect" aria-label="날짜 선택"></select>
+      </label>
+      <div class="filter" role="group" aria-label="언어 선택">
+        <button type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" data-filter="ko" aria-pressed="false">한국어</button>
+        <button type="button" data-filter="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <div class="jumps" id="jumps"></div>
+  </nav>
+
+  <div class="index-grid" id="indexGrid"></div>
+  <div id="sections"></div>
+</div>
+
+
+<script>
+/* EVall Daily EV News Comic viewer — data from data/days.json + data/2026/<YYYYMMDD>.json
+   Images are stored as base64 text (*.jpg.b64) because the GitHub connector
+   cannot push binary files; the viewer decodes them to blob URLs. */
+var DAYS_META=[], cache={}, imgCache={};
+function dayPrefix(day){return day.date.replace(/-/g,"")}
+function scene(day,i,n,lang){
+  if(day.panelScenes)return day.sceneDir+"/panel-"+(lang||"ko")+"/scene-"+(i+1)+"-"+n+".jpg.b64";
+  return day.sceneDir+"/scene-"+(i+1)+"-"+n+".jpg.b64";
+}
+function tailX(day,i,n){
+  var fx=day.faceX?day.faceX[i][n-1]:(n===3?0.709:0.291);
+  return Math.max(9.7,Math.min(90.3,fx*100)).toFixed(1)+"%";
+}
+function tail(day,i,n){
+  return '<svg class="tail" style="--tail-x:'+tailX(day,i,n)+'" viewBox="0 0 48 30" aria-hidden="true">'
+    +'<path d="M6 0 L42 0 L24 28 Z" fill="#fff"/>'
+    +'<path d="M6 4 L24 28 L42 4" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>'
+    +'</svg>';
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function comicHTML(day, lang, i, c){
+  var code = (lang==="ko"?"KO":"EN")+"_0"+(i+1);
+  var id = dayPrefix(day)+"-"+lang+"-0"+(i+1);
+  var other = dayPrefix(day)+"-"+(lang==="ko"?"en":"ko")+"-0"+(i+1);
+  var otherLabel = lang==="ko" ? "English version" : "한국어판 보기";
+  var srcLabel = lang==="ko" ? "출처" : "Source";
+  var img1 = scene(day,i,1,lang);
+  var std = day.panelScenes?" std":"";
+  var stats = c.stats.map(function(s){return '<span class="stat">'+s+'</span>'}).join("");
+  var bars = c.bars.map(function(b){
+    return '<div class="bar-row"><span>'+esc(b[0])+'</span><span class="bar-track"><span class="bar-fill" style="display:block;width:'+Math.min(b[1],100)+'%"></span></span><span>'+esc(b[2])+'</span></div>';
+  }).join("");
+  return '<article class="comic" id="'+id+'" lang="'+lang+'"><div class="card-inner">'
+    +'<div class="comic-head"><img class="logo" src="assets/evall-logo.png.b64" alt="EVALL | Electric Vehicle Academy &amp; Learning Lab">'
+    +'<div class="meta">'+day.date+'<br>'+code+' · '+esc(c.tag)+'</div></div>'
+    +'<h3>'+esc(c.title).replace(/\n/g,"<br>")+'</h3>'
+    +'<div class="panels">'
+    +'<div class="panel photo'+std+'"><img class="scene-img" src="'+img1+'" alt="'+esc(c.title.replace(/\n/g," "))+'">'
+    +(c.p1?'<div class="speech">'+esc(c.p1)+tail(day,i,1)+'</div>':'')+'</div>'
+    +'<div class="panel'+std+'">'
+    +(day.panelScenes?'<img class="scene-img" src="'+scene(day,i,2,lang)+'" alt="">':'')
+    +'<div class="speech">'+esc(c.p2)+'<div class="stats">'+stats+'</div>'+tail(day,i,2)+'</div>'
+    +(day.panelScenes?'':'<div class="scene-wrap"><img class="scene-img" src="'+scene(day,i,2,lang)+'" alt=""></div>')+'</div>'
+    +'<div class="panel alt'+std+'">'
+    +(day.panelScenes?'<img class="scene-img" src="'+scene(day,i,3,lang)+'" alt="">':'')
+    +'<div class="speech">'+esc(c.p3)+'<div class="bars">'+bars+'</div>'+tail(day,i,3)+'</div>'
+    +(day.panelScenes?'':'<div class="scene-wrap"><img class="scene-img" src="'+scene(day,i,3,lang)+'" alt=""></div>')+'</div>'
+    +'<div class="panel expert'+std+'">'
+    +(day.panelScenes?'<img class="scene-img" src="'+scene(day,i,4,lang)+'" alt="">':'')
+    +'<div class="speech">'+esc(c.p4)+tail(day,i,4)+'</div>'
+    +(day.panelScenes?'':'<div class="scene-wrap"><img class="scene-img" src="'+scene(day,i,4,lang)+'" alt=""></div>')+'</div>'
+    +'</div>'
+    +'<div class="comic-foot">'
+    +'<a class="src" href="'+day.sources[i].url+'" target="_blank" rel="noopener">'+srcLabel+': '+esc(day.sources[i].name)+' ↗</a>'
+    +'<span class="sp"></span>'
+    +'<a class="btn" href="#'+other+'">'+otherLabel+'</a>'
+    +'</div></div></article>';
+}
+var currentFilter="all";
+function applyFilter(){
+  document.querySelectorAll("section[data-lang]").forEach(function(s){
+    s.style.display=(currentFilter==="all"||s.getAttribute("data-lang")===currentFilter)?"":"none";
+  });
+  document.querySelectorAll(".idx").forEach(function(a){
+    a.style.display=(currentFilter==="all"||a.classList.contains(currentFilter))?"":"none";
+  });
+}
+function hydrateImages(){
+  document.querySelectorAll('img[src$=".b64"]').forEach(function(img){
+    var url=img.getAttribute("src");
+    if(imgCache[url]){img.src=imgCache[url];return;}
+    img.removeAttribute("src");
+    fetch(url).then(function(r){return r.text()}).then(function(t){
+      var bin=atob(t.trim()), bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      var type=url.indexOf(".png")>-1?"image/png":"image/jpeg";
+      var blobUrl=URL.createObjectURL(new Blob([bytes],{type:type}));
+      imgCache[url]=blobUrl; img.src=blobUrl;
+    }).catch(function(){});
+  });
+}
+function render(day){
+  document.getElementById("dateTitle").textContent=day.dateLabel+" · EV 뉴스 만화";
+  document.title="EVall Daily EV News Comic "+day.date;
+  var jumps="", index="", sections="";
+  [["ko",day.ko,"한국어 6편","국내 3편 · 해외 3편"],["en",day.en,"English — 6 comics","3 from Korea · 3 global"]].forEach(function(g){
+    var lang=g[0], list=g[1];
+    list.forEach(function(c,i){
+      var code=(lang==="ko"?"KO":"EN")+"_0"+(i+1);
+      var id=dayPrefix(day)+"-"+lang+"-0"+(i+1);
+      jumps+='<a class="'+lang+'" href="#'+id+'">'+code+'</a>';
+      index+='<a class="idx '+lang+'" href="#'+id+'"><img src="'+scene(day,i,1,lang)+'" alt="">'
+        +'<div class="t"><div class="code">'+code+' · '+esc(c.tag)+'</div><div class="name">'+esc(c.title).replace(/\n/g,"<br>")+'</div></div></a>';
+    });
+    sections+='<section data-lang="'+lang+'"><h2 class="lang">'+g[2]+'</h2><p class="lang-sub">'+g[3]+'</p>'
+      + list.map(function(c,i){return comicHTML(day,lang,i,c)}).join("") + '</section>';
+  });
+  document.getElementById("jumps").innerHTML=jumps;
+  document.getElementById("indexGrid").innerHTML=index;
+  document.getElementById("sections").innerHTML=sections;
+  applyFilter(); hydrateImages();
+}
+var dateSelect=document.getElementById("dateSelect");
+function loadDay(date){
+  if(cache[date]){render(cache[date]);return Promise.resolve();}
+  var meta=DAYS_META.filter(function(d){return d.date===date})[0];
+  return fetch(meta.file).then(function(r){return r.json()}).then(function(day){
+    cache[date]=day; render(day);
+  });
+}
+dateSelect.addEventListener("change",function(){loadDay(dateSelect.value).then(function(){window.scrollTo(0,0)})});
+document.querySelectorAll(".filter button").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll(".filter button").forEach(function(b){b.setAttribute("aria-pressed","false")});
+    btn.setAttribute("aria-pressed","true");
+    currentFilter=btn.getAttribute("data-filter");
+    applyFilter();
+  });
+});
+fetch("data/days.json?ts="+Date.now()).then(function(r){return r.json()}).then(function(data){
+  /* cache self-check: if published version differs, reload once past cache */
+  var meta=document.querySelector('meta[name="comic-version"]');
+  if(data.version&&meta&&data.version!==meta.getAttribute("content")
+     &&!sessionStorage.getItem("comicReloaded")){
+    sessionStorage.setItem("comicReloaded","1");
+    location.replace(location.pathname+"?v="+data.version+location.hash);
+    return;
+  }
+  DAYS_META=data.days;
+  DAYS_META.forEach(function(day){
+    var opt=document.createElement("option");
+    opt.value=day.date;
+    opt.textContent=day.dateLabel+" ("+day.date+")";
+    dateSelect.appendChild(opt);
+  });
+  var initial=DAYS_META[0], hashMatch=/^#(\d{8})-/.exec(location.hash);
+  if(hashMatch){
+    var hd=DAYS_META.filter(function(d){return d.date.replace(/-/g,"")===hashMatch[1]})[0];
+    if(hd)initial=hd;
+  }
+  dateSelect.value=initial.date;
+  loadDay(initial.date).then(function(){
+    if(hashMatch){var t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}
+  });
+});
+</script>
+</body>
+</html>

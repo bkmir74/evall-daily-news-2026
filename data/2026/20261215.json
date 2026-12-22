@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-15",
+ "dateLabel": "2026년 12월 15일",
+ "sceneDir": "img/2026/20261215",
+ "sources": [
+  {
+   "name": "동아 EV라운지",
+   "url": "https://evlounge.donga.com/FOREV/article/all/20261214/135194910/3"
+  },
+  {
+   "name": "뉴시스",
+   "url": "https://nwww.newsis.com/view/NISX20261214_0003907685"
+  },
+  {
+   "name": "전자신문",
+   "url": "https://m.etnews.com/20261214000440"
+  },
+  {
+   "name": "Zapmap",
+   "url": "https://www.zapmap.com/news/byd-and-beev-bring-five-minute-flash-charging-uk"
+  },
+  {
+   "name": "EVXL",
+   "url": "https://evxl.co/2026/12/14/musk-every-ai4-tesla-robotaxi-capable-cybercab-cost-per-mile/"
+  },
+  {
+   "name": "NHTSA 26V717",
+   "url": "https://openclassactions.com/recalls/cadillac-lyriq-chevrolet-blazer-ev-brake-recall.php"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 정책",
+   "title": "현대차·기아, 세액공제 혜택 나눈다",
+   "p2": "현대자동차·기아는 12월 14일 서울 양재 본사에서 산업통상부, 한국자동차모빌리티산업협회와 전기차 생태계 경쟁력 강화 이행 업무협약을 체결했습니다.",
+   "stats": [
+    "협약 <b>12월 14일</b>",
+    "시행 <b>2027년</b>"
+   ],
+   "p3": "내년부터 시행되는 전기차 국내생산세액공제 효과를 구매 고객과 부품 협력사까지 확산하고, 자율주행 기술과 원가 경쟁력 투자를 확대합니다. 2030년까지 약 8조 5,000억 원 상생 프로그램도 추진합니다.",
+   "bars": [
+    [
+     "상생 프로그램",
+     85,
+     "8.5조 원"
+    ]
+   ],
+   "p4": "세제 혜택이 실제 가격 인하와 협력사 전환으로 이어지는지가 관건입니다. 소비자 체감 가격을 지켜봐야 합니다."
+  },
+  {
+   "tag": "국내 · 배터리",
+   "title": "소금 배터리, K배터리 추격전 시작",
+   "p2": "중국 CATL은 12월 10일 나트륨이온 배터리 기반 에너지저장장치의 양산과 첫 제품 출하를 공개했습니다. 국내 배터리 업계의 추격이 본격화됐습니다.",
+   "stats": [
+    "CATL 출하 <b>12월 10일</b>",
+    "SK온 <b>2028년</b>"
+   ],
+   "p3": "SK온은 내년까지 시제품을 개발해 2028년 상용화를 목표로 하고, LG에너지솔루션은 2029~2030년 ESS용 나트륨이온 배터리 양산을 추진합니다. 삼성SDI는 데이터센터 무정전전원장치에 우선 적용할 방침입니다.",
+   "bars": [
+    [
+     "SK온 상용화",
+     70,
+     "2028년"
+    ],
+    [
+     "LG엔솔 양산",
+     90,
+     "2029~30년"
+    ]
+   ],
+   "p4": "나트륨이온은 원료 부담을 낮출 수 있지만, 에너지밀도와 수명 검증이 먼저입니다. 용도별 안전 기준도 함께 세워야 합니다."
+  },
+  {
+   "tag": "국내 · 시장·안전",
+   "title": "전기차 120만 대 시대, 과제는 충전·안전",
+   "p2": "국내 전기차 누적 보급이 120만 대를 넘어섰습니다. 12월 14일 전기차리더스포럼에서는 중국산 공세, 충전사업자 적자, 배터리 안전 불안이 과제로 꼽혔습니다.",
+   "stats": [
+    "누적 <b>120만 대+</b>",
+    "화재 중 주차·충전 <b>63%</b>"
+   ],
+   "p3": "중국산 전기차는 올해 1~9월 11만 2,968대가 팔려 국내 시장의 38.1%를 차지했습니다. 매출 상위 6개 충전사업자 중 5곳은 순손실 상태로 지적됐습니다.",
+   "bars": [
+    [
+     "중국산 점유율",
+     38,
+     "38.1%"
+    ],
+    [
+     "주차·충전 화재",
+     63,
+     "63%"
+    ]
+   ],
+   "p4": "전기차 화재 148건 분석에서 63%가 주차·충전 중 발생했습니다. 보급 속도만큼 검사와 충전 운영 품질을 높여야 합니다."
+  },
+  {
+   "tag": "해외 · 충전",
+   "title": "BYD, 영국에 1,500kW 플래시 충전",
+   "p2": "BYD와 영국 충전사업자 Be.EV가 맨체스터 충전 오아시스에 영국 첫 1,500kW 플래시 충전기를 설치했습니다. 단일 커넥터 최대 출력입니다.",
+   "stats": [
+    "출력 <b>1,500kW</b>",
+    "10→70% <b>약 5분</b>"
+   ],
+   "p3": "호환 차량은 10%에서 70%까지 약 5분, 10%에서 97%까지 9분 충전이 가능하다고 밝혔습니다. 2027년 4월까지 12곳, 이후 약 300곳을 목표로 합니다.",
+   "bars": [
+    [
+     "플래시 충전",
+     100,
+     "1,500kW"
+    ],
+    [
+     "기존 최대",
+     27,
+     "400kW"
+    ]
+   ],
+   "p4": "초고출력일수록 케이블 냉각, 배터리 열관리, 현장 전력 설비가 함께 검증돼야 합니다. 속도만큼 안전 여유가 중요합니다."
+  },
+  {
+   "tag": "해외 · 자율주행",
+   "title": "머스크 \"AI4 테슬라, 모두 로보택시 가능\"",
+   "p2": "일론 머스크는 12월 13일 AI4 컴퓨터를 탑재한 모든 테슬라가 로보택시가 될 수 있다고 밝혔습니다. 다만 소유자 차량의 참여 시작일은 제시하지 않았습니다.",
+   "stats": [
+    "대상 <b>AI4 탑재차</b>",
+    "전망 <b>2027년 2분기</b>"
+   ],
+   "p3": "이전 세대인 하드웨어 3 차량은 이번 주장에서 제외됩니다. 테슬라 AI 담당 임원은 소유자 차량이 2027년 2분기쯤 로보택시 운행에 합류할 수 있다고 전망한 바 있습니다.",
+   "bars": [
+    [
+     "소유자 합류 전망",
+     60,
+     "2027년 2분기"
+    ]
+   ],
+   "p4": "컴퓨터 성능과 실제 무인 운행 허가는 다른 문제입니다. 감독 없는 운행의 책임과 안전 검증을 분리해 봐야 합니다."
+  },
+  {
+   "tag": "해외 · 안전",
+   "title": "GM 전기차 67,380대, 제동 소프트웨어 리콜",
+   "p2": "GM은 캐딜락 리릭·셀레스틱·비스틱과 쉐보레 블레이저 EV 등 전기차 67,380대를 리콜합니다. 소유자 안내문이 12월 14일 발송 예정이었습니다.",
+   "stats": [
+    "대상 <b>67,380대</b>",
+    "조치 <b>무상 업데이트</b>"
+   ],
+   "p3": "저속에서 가볍게 제동하며 급회전하고 요철을 넘을 때 제동이 순간적으로 풀릴 수 있는 소프트웨어 결함입니다. 무상 소프트웨어 업데이트로 조치합니다.",
+   "bars": [
+    [
+     "리콜 대상",
+     67,
+     "67,380대"
+    ]
+   ],
+   "p4": "제동은 소프트웨어라도 안전 핵심 기능입니다. 업데이트 완료 여부를 차량별로 확인하고, 이상 감각이 있으면 즉시 점검해야 합니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Policy",
+   "title": "Hyundai and Kia to Share EV Tax-Credit Benefits",
+   "p2": "Hyundai Motor and Kia signed an EV ecosystem competitiveness agreement with the industry ministry and KAMA at their Yangjae headquarters in Seoul on December 14.",
+   "stats": [
+    "Signed <b>Dec 14</b>",
+    "Starts <b>2027</b>"
+   ],
+   "p3": "The domestic EV production tax credit taking effect next year should reach buyers and parts suppliers, alongside more investment in autonomous driving and cost competitiveness. A mutual-growth program worth about 8.5 trillion won runs through 2030.",
+   "bars": [
+    [
+     "Growth program",
+     85,
+     "8.5T won"
+    ]
+   ],
+   "p4": "The test is whether tax benefits become real price cuts and supplier transitions. Watch the price buyers actually feel."
+  },
+  {
+   "tag": "Korea · Battery",
+   "title": "Sodium Batteries: Korean Makers Chase CATL",
+   "p2": "China's CATL disclosed mass production and first shipments of sodium-ion battery energy storage systems on December 10, sharpening the chase by Korean battery makers.",
+   "stats": [
+    "CATL shipped <b>Dec 10</b>",
+    "SK On <b>2028</b>"
+   ],
+   "p3": "SK On aims to finish prototypes by next year and commercialize in 2028, while LG Energy Solution targets sodium-ion ESS production in 2029-2030. Samsung SDI plans to apply its cells first to data-center UPS units.",
+   "bars": [
+    [
+     "SK On launch",
+     70,
+     "2028"
+    ],
+    [
+     "LGES output",
+     90,
+     "2029-30"
+    ]
+   ],
+   "p4": "Sodium-ion can ease raw-material pressure, but energy density and lifespan must be proven first, with safety rules for each use."
+  },
+  {
+   "tag": "Korea · Market·Safety",
+   "title": "1.2 Million EVs in Korea, Charging and Safety Lag",
+   "p2": "Korea's cumulative EV fleet has passed 1.2 million. A December 14 EV leaders forum flagged Chinese competition, charging-operator losses and battery safety concerns.",
+   "stats": [
+    "Fleet <b>1.2M+</b>",
+    "Parked/charging fires <b>63%</b>"
+   ],
+   "p3": "Chinese-built EVs sold 112,968 units from January to September, taking 38.1% of the Korean market. Five of the top six charging operators by revenue were cited as loss-making.",
+   "bars": [
+    [
+     "Chinese-built share",
+     38,
+     "38.1%"
+    ],
+    [
+     "Parked/charging",
+     63,
+     "63%"
+    ]
+   ],
+   "p4": "In an analysis of 148 EV fires, 63% occurred while parked or charging. Inspection and charging quality must rise with adoption speed."
+  },
+  {
+   "tag": "Global · Charging",
+   "title": "BYD Brings 1,500 kW Flash Charging to the UK",
+   "p2": "BYD and UK operator Be.EV installed Britain's first 1,500 kW Flash chargers at the Manchester Charging Oasis, delivering that peak through a single connector.",
+   "stats": [
+    "Peak <b>1,500 kW</b>",
+    "10-70% <b>about 5 min</b>"
+   ],
+   "p3": "Compatible cars can charge from 10% to 70% in about five minutes and from 10% to 97% in nine minutes, the companies say. Twelve sites are planned by April 2027, targeting about 300.",
+   "bars": [
+    [
+     "Flash charging",
+     100,
+     "1,500 kW"
+    ],
+    [
+     "Previous max",
+     27,
+     "400 kW"
+    ]
+   ],
+   "p4": "At this power, cable cooling, battery thermal control and site power equipment must all be verified together. Safety margin matters as much as speed."
+  },
+  {
+   "tag": "Global · Autonomy",
+   "title": "Musk: Every AI4 Tesla Can Be a Robotaxi",
+   "p2": "Elon Musk said on December 13 that every Tesla built with the AI4 computer can work as a Robotaxi, without giving a start date for owner cars to join.",
+   "stats": [
+    "Scope <b>AI4 cars</b>",
+    "Estimate <b>Q2 2027</b>"
+   ],
+   "p3": "Older Hardware 3 cars are excluded from the claim. Tesla's AI chief previously estimated owner cars could join the Robotaxi fleet around the second quarter of 2027.",
+   "bars": [
+    [
+     "Owner cars",
+     60,
+     "Q2 2027"
+    ]
+   ],
+   "p4": "Computer capability and permission for unsupervised driving are different questions. Responsibility and safety validation must be judged separately."
+  },
+  {
+   "tag": "Global · Safety",
+   "title": "GM Recalls 67,380 EVs Over Brake Software",
+   "p2": "GM is recalling 67,380 electric vehicles, including the Cadillac Lyriq, Celestiq and Vistiq and the Chevrolet Blazer EV. Owner letters were expected on December 14.",
+   "stats": [
+    "Scope <b>67,380</b>",
+    "Fix <b>free update</b>"
+   ],
+   "p3": "A software defect can briefly release braking at low speed during light braking in a sharp turn over a bump or dip. The remedy is a free software update.",
+   "bars": [
+    [
+     "Recalled",
+     67,
+     "67,380"
+    ]
+   ],
+   "p4": "Braking is safety-critical even when it is software. Confirm the update car by car, and inspect immediately if pedal feel changes."
+  }
+ ]
+}

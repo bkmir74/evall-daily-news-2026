@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-18",
+ "dateLabel": "2026년 12월 18일",
+ "sceneDir": "img/2026/20261218",
+ "panelScenes": true,
+ "faceX": [
+  [
+   0.33,
+   0.37,
+   0.48,
+   0.41
+  ],
+  [
+   0.49,
+   0.37,
+   0.29,
+   0.31
+  ],
+  [
+   0.35,
+   0.47,
+   0.49,
+   0.57
+  ],
+  [
+   0.36,
+   0.4,
+   0.48,
+   0.5
+  ],
+  [
+   0.3,
+   0.47,
+   0.37,
+   0.38
+  ],
+  [
+   0.5,
+   0.44,
+   0.5,
+   0.5
+  ]
+ ],
+ "sources": [
+  {
+   "name": "조선비즈",
+   "url": "https://biz.chosun.com/en/en-industry/2026/12/17/AZAO4GU3HJHYPIKJOEAVQYE34Y/"
+  },
+  {
+   "name": "머니투데이",
+   "url": "https://www.mt.co.kr/amp/industry/2026/12/17/2026121716313587002"
+  },
+  {
+   "name": "스밈",
+   "url": "https://www.smimnews.com/news/policy-info/welfare-support/2026/12/17/20261217500104"
+  },
+  {
+   "name": "ChargerFeed",
+   "url": "https://chargerfeed.com/article/byd-flash-charger-fire-first-reported-battery-temperature-december-2026"
+  },
+  {
+   "name": "Automatica Press",
+   "url": "https://www.automaticapress.com/articles/rivian-unveils-d2-robotaxi-bound-for-ubers-network-in-2028-mxgwgl7b"
+  },
+  {
+   "name": "BMW Group",
+   "url": "https://newsroom.bmwgroup.com/global/from-cell-chemistry-to-the-vehicle-how-the-bmw-group-develops-its-gen6-high-voltage-battery"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 자율주행",
+   "title": "광주 자율주행, 아이오닉 5 200대",
+   "p2": "현대자동차와 기아는 광주 자율주행 실증 사업에 아이오닉 5 기반 시험차 200대를 공급하고, 호출·배차·차량 관제를 맡겠다고 12월 17일 밝혔습니다.",
+   "stats": [
+    "시험차 <b>200대</b>",
+    "카메라 <b>10개</b>"
+   ],
+   "p3": "시험차에는 카메라 10개, 레이더 1개, 초음파 센서 12개가 달립니다. 자체 자율주행 시스템 아트리아 AI를 단 차량으로 레벨4 기술도 시험합니다.",
+   "bars": [
+    [
+     "카메라",
+     83,
+     "10개"
+    ],
+    [
+     "초음파 센서",
+     100,
+     "12개"
+    ]
+   ],
+   "p4": "복잡한 도심에서 모은 예외 상황 데이터가 실력을 가릅니다. 택시 업계와 함께 실제 교통 서비스로 이어지는지가 관건입니다."
+  },
+  {
+   "tag": "국내 · 배터리",
+   "title": "LG엔솔, AI로 셀 설계 하루 만에",
+   "p2": "LG에너지솔루션은 AI를 활용해 고객사 배터리 수주 사양 분석 시간을 기존 2주에서 1시간으로 줄였다고 12월 17일 국회 포럼에서 밝혔습니다.",
+   "stats": [
+    "수주 분석 <b>2주→1시간</b>",
+    "셀 설계 <b>14일→1일</b>"
+   ],
+   "p3": "최적 셀 설계도 14일 이상에서 하루 이내로 약 90% 단축했습니다. 요구 성능을 입력하면 설계 인자를 10분 안에 역추적해 찾는 방식입니다.",
+   "bars": [
+    [
+     "기존 셀 설계",
+     100,
+     "14일+"
+    ],
+    [
+     "AI 셀 설계",
+     7,
+     "1일 이내"
+    ]
+   ],
+   "p4": "다음 단계는 실험실 자동화입니다. 설계 속도가 빨라질수록 샘플 제작과 실제 성능 검증이 뒤처지지 않아야 합니다."
+  },
+  {
+   "tag": "국내 · 정책",
+   "title": "내년 보조금, 5,000만 원이 기준",
+   "p2": "2027년 전기차 보조금은 기본가격 5,000만 원 미만이어야 전액을 받습니다. 기존 5,300만 원 미만에서 기준이 300만 원 낮아집니다.",
+   "stats": [
+    "전액 기준 <b>5,000만 원 미만</b>",
+    "지원 <b>43만 대</b>"
+   ],
+   "p3": "50% 지급 상한도 8,500만 원에서 8,000만 원으로 내려갑니다. 반면 지원 물량은 30만 대에서 43만 대로, 예산은 2조 1,403억 원으로 늘어납니다.",
+   "bars": [
+    [
+     "2026년 물량",
+     70,
+     "30만 대"
+    ],
+    [
+     "2027년 물량",
+     100,
+     "43만 대"
+    ]
+   ],
+   "p4": "5,000만~5,300만 원과 8,000만~8,500만 원 구간은 올해 출고가 유리합니다. 세부 지침은 연초에 확정되니 기본가격부터 확인하세요."
+  },
+  {
+   "tag": "해외 · 화재 안전",
+   "title": "BYD 초급속 충전 중 화재, 원인 미상",
+   "p2": "중국에서 BYD 세단이 최대 1,500kW 플래시 충전기에 연결된 채 흰 연기를 내고, 분리한 뒤 불이 붙는 영상이 12월 15일 공개됐습니다.",
+   "stats": [
+    "충전기 최대 <b>1,500kW</b>",
+    "원인 <b>미확인</b>"
+   ],
+   "p3": "원인은 아직 밝혀지지 않았습니다. 배터리인지, 차량의 다른 부위인지, 충전기인지 확인된 바가 없고 BYD의 공식 설명도 보도되지 않았습니다.",
+   "bars": [
+    [
+     "영상 공개",
+     50,
+     "12월 15일"
+    ],
+    [
+     "공식 설명",
+     5,
+     "아직 없음"
+    ]
+   ],
+   "p4": "충전 중 연기가 나면 즉시 멀리 떨어져 119에 신고하세요. 케이블을 분리해도 안전하다고 단정하면 안 됩니다."
+  },
+  {
+   "tag": "해외 · 자율주행",
+   "title": "리비안 D2, 2028년 우버 로보택시",
+   "p2": "리비안은 중형 전기 SUV R2 기반 로보택시 D2를 공개했습니다. 2028년 샌프란시스코와 마이애미에서 우버 네트워크로 운행을 시작할 계획입니다.",
+   "stats": [
+    "운행 시작 <b>2028년</b>",
+    "첫 도시 <b>2곳</b>"
+   ],
+   "p3": "운전자가 타는 포인트 투 포인트 주행 보조는 먼저 보급됩니다. 손은 떼도 눈은 도로를 봐야 하는 감독형 시스템으로, 로보택시와는 단계가 다릅니다.",
+   "bars": [
+    [
+     "첫 도시",
+     8,
+     "2곳"
+    ],
+    [
+     "계획 도시",
+     100,
+     "25곳"
+    ]
+   ],
+   "p4": "감독형 보조와 무인 운행은 책임의 경계가 다릅니다. 2028년 실제 운행 전까지 안전 검증 결과가 계속 공개돼야 합니다."
+  },
+  {
+   "tag": "해외 · 배터리 기술",
+   "title": "BMW Gen6 셀, 765Wh/L까지",
+   "p2": "BMW그룹은 6세대 고전압 배터리에 지름 46mm 원통형 셀을 처음 적용했다고 밝혔습니다. 높이는 95mm와 120mm 두 가지입니다.",
+   "stats": [
+    "셀 지름 <b>46mm</b>",
+    "최대 <b>765Wh/L</b>"
+   ],
+   "p3": "셀 기준 체적 에너지밀도는 최대 765Wh/L까지 올라갑니다. 셀을 팩에 직접 넣는 구조와 800V 아키텍처로 주행거리와 충전 성능을 함께 노립니다.",
+   "bars": [
+    [
+     "셀 높이 1",
+     79,
+     "95mm"
+    ],
+    [
+     "셀 높이 2",
+     100,
+     "120mm"
+    ]
+   ],
+   "p4": "765Wh/L는 셀 수치이지 팩 전체 수치가 아닙니다. 냉각과 하우징까지 포함한 실제 차량 효율로 비교해야 합니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Autonomy",
+   "title": "Gwangju Pilot Gets\n200 Ioniq 5 Cars",
+   "p2": "Hyundai Motor and Kia said on December 17 they will supply 200 Ioniq 5-based test vehicles for Gwangju's autonomous driving pilot and handle hailing, dispatch and fleet management.",
+   "stats": [
+    "Test cars <b>200</b>",
+    "Cameras <b>10</b>"
+   ],
+   "p3": "Each test car carries 10 cameras, 1 radar and 12 ultrasonic sensors. Cars with their own Atria AI system will also test Level 4 technology.",
+   "bars": [
+    [
+     "Cameras",
+     83,
+     "10"
+    ],
+    [
+     "Ultrasonic",
+     100,
+     "12"
+    ]
+   ],
+   "p4": "Edge-case data from complex city roads will decide real skill. The key is whether the pilot becomes an actual transport service with the taxi industry."
+  },
+  {
+   "tag": "Korea · Battery",
+   "title": "LGES Cuts Cell Design\nto One Day With AI",
+   "p2": "LG Energy Solution said on December 17 it has cut analysis of customer battery bid specifications from two weeks to one hour using AI.",
+   "stats": [
+    "Bid review <b>2 wks to 1 hr</b>",
+    "Cell design <b>14 to 1 day</b>"
+   ],
+   "p3": "Optimal cell design also fell from over 14 days to within one day, about 90% faster. Enter target performance and the system traces design factors within 10 minutes.",
+   "bars": [
+    [
+     "Before",
+     100,
+     "14+ days"
+    ],
+    [
+     "With AI",
+     7,
+     "within 1 day"
+    ]
+   ],
+   "p4": "Laboratory automation is next. As design speeds up, sample building and real performance validation must not fall behind."
+  },
+  {
+   "tag": "Korea · Policy",
+   "title": "2027 EV Subsidy Line\nFalls to 50M Won",
+   "p2": "From 2027, a Korean EV subsidy is paid in full only below a base price of 50 million won, down from under 53 million won this year.",
+   "stats": [
+    "Full pay <b>under 50M won</b>",
+    "Volume <b>430,000</b>"
+   ],
+   "p3": "The 50% payment ceiling also falls from 85 million to 80 million won. Support volume grows from 300,000 to 430,000 vehicles, with a 2.1403 trillion won budget.",
+   "bars": [
+    [
+     "2026 volume",
+     70,
+     "300,000"
+    ],
+    [
+     "2027 volume",
+     100,
+     "430,000"
+    ]
+   ],
+   "p4": "Cars at 50-53 million and 80-85 million won favour delivery this year. Final rules come early next year, so check the base price first."
+  },
+  {
+   "tag": "Global · Fire Safety",
+   "title": "BYD Burns After Flash\nCharging, Cause Unknown",
+   "p2": "Videos posted December 15 in China show a BYD sedan smoking while connected to a Flash Charger rated up to 1,500 kW, then catching fire after disconnection.",
+   "stats": [
+    "Charger max <b>1,500 kW</b>",
+    "Cause <b>unknown</b>"
+   ],
+   "p3": "The cause is not established. Reports do not show whether the fault was in the battery, another part of the car, or the charger, and no BYD statement was reported.",
+   "bars": [
+    [
+     "Video posted",
+     50,
+     "Dec 15"
+    ],
+    [
+     "Official word",
+     5,
+     "none yet"
+    ]
+   ],
+   "p4": "If a car smokes while charging, move away and call emergency services. An unplugged car must not be assumed safe."
+  },
+  {
+   "tag": "Global · Autonomy",
+   "title": "Rivian D2 Heads to Uber in 2028",
+   "p2": "Rivian unveiled the D2 robotaxi based on its mid-size R2 electric SUV. Service on Uber's network is planned to start in San Francisco and Miami in 2028.",
+   "stats": [
+    "Launch <b>2028</b>",
+    "First cities <b>2</b>"
+   ],
+   "p3": "Its supervised Point to Point driving assistant reaches owners first. Hands may leave the wheel, but eyes must stay on the road — a different stage from a robotaxi.",
+   "bars": [
+    [
+     "First cities",
+     8,
+     "2"
+    ],
+    [
+     "Planned cities",
+     100,
+     "25"
+    ]
+   ],
+   "p4": "Supervised assistance and driverless operation carry different responsibility. Safety validation results should keep coming before 2028 service."
+  },
+  {
+   "tag": "Global · Battery Tech",
+   "title": "BMW Gen6 Cells Reach 765 Wh/L",
+   "p2": "BMW Group is adopting 46 mm diameter cylindrical cells for the first time in its Gen6 high-voltage battery, in 95 mm and 120 mm heights.",
+   "stats": [
+    "Cell diameter <b>46 mm</b>",
+    "Up to <b>765 Wh/L</b>"
+   ],
+   "p3": "Volumetric energy density reaches up to 765 Wh/L at cell level. Cells integrate directly into the pack on an 800V architecture for range and charging performance.",
+   "bars": [
+    [
+     "Height 1",
+     79,
+     "95 mm"
+    ],
+    [
+     "Height 2",
+     100,
+     "120 mm"
+    ]
+   ],
+   "p4": "765 Wh/L describes the cell, not the whole pack. Compare real vehicle efficiency including cooling and housing."
+  }
+ ]
+}

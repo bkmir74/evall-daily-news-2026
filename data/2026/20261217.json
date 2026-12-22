@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-17",
+ "dateLabel": "2026년 12월 17일",
+ "sceneDir": "img/2026/20261217",
+ "panelScenes": true,
+ "faceX": [
+  [
+   0.18,
+   0.38,
+   0.17,
+   0.3
+  ],
+  [
+   0.15,
+   0.3,
+   0.4,
+   0.63
+  ],
+  [
+   0.32,
+   0.28,
+   0.52,
+   0.63
+  ],
+  [
+   0.2,
+   0.35,
+   0.53,
+   0.62
+  ],
+  [
+   0.36,
+   0.28,
+   0.43,
+   0.3
+  ],
+  [
+   0.28,
+   0.36,
+   0.48,
+   0.62
+  ]
+ ],
+ "sources": [
+  {
+   "name": "매일경제",
+   "url": "https://www.mk.co.kr/news/business/12235317"
+  },
+  {
+   "name": "더드라이브",
+   "url": "https://thedrive.co.kr/news/newsview.php?ncode=1065583971657960"
+  },
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261215055300017?section=industry/automobile"
+  },
+  {
+   "name": "CarNewsChina",
+   "url": "https://carnewschina.com/2026/12/16/geely-comments-on-use-of-ai-for-charging-electric-cars/"
+  },
+  {
+   "name": "Reuters via Akka",
+   "url": "https://www.akka.app/post/tesla-assisted-driving"
+  },
+  {
+   "name": "BMW Group",
+   "url": "https://newsroom.bmwgroup.com/global/ces-2027-world-premiere-of-the-new-bmw-m3"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 충전",
+   "title": "현대차그룹, 충전기 25만 기로 늘린다",
+   "p2": "현대자동차그룹은 계열사별로 나뉜 전기차 충전 사업을 현대엔지니어링 중심으로 통합하고, 국내 충전 인프라를 1만 6,000여 기에서 2035년 25만 기로 확대하겠다고 12월 16일 밝혔습니다.",
+   "stats": [
+    "현재 <b>1만 6,000여 기</b>",
+    "2035년 <b>25만 기</b>"
+   ],
+   "p3": "케이블을 연결하면 인증·충전·결제가 이뤄지는 플러그 앤 차지 2.0은 제네시스 GV90부터 적용해 내년 현대차·기아 전기차로 넓힙니다. 충전 시작까지 걸리는 시간은 약 2초 수준으로 줄였습니다.",
+   "bars": [
+    [
+     "현재",
+     6,
+     "1.6만 기"
+    ],
+    [
+     "2035 목표",
+     100,
+     "25만 기"
+    ]
+   ],
+   "p4": "충전기 수만큼 중요한 것은 고장 대응과 충전 중 배터리 점검입니다. 그룹 전기차 25개 모델에 적용된 K-VAS로 온도·전압·전류를 실시간 확인하는 체계가 함께 가야 합니다."
+  },
+  {
+   "tag": "국내 · 기술",
+   "title": "기아 EV3, 태양광으로 연 1,700km 더",
+   "p2": "현대차·기아는 소형 전기 SUV EV3를 기반으로 한 연구용 차량 'EV3 스터디카 2.0'을 운용하며 태양광 발전과 재활용 소재 기술을 검증하고 있습니다.",
+   "stats": [
+    "연간 <b>약 1,700km</b>",
+    "하루 <b>약 4.7km</b>"
+   ],
+   "p3": "지붕 태양광 시스템은 서울 일조 환경과 EV3 전비를 기준으로 연간 약 1,700km, 하루 평균 약 4.7km의 추가 주행거리를 확보할 수 있다고 설명했습니다. 재활용·바이오 소재 부품은 총 93개입니다.",
+   "bars": [
+    [
+     "하루 추가",
+     28,
+     "4.7km"
+    ],
+    [
+     "연간 추가",
+     100,
+     "1,700km"
+    ]
+   ],
+   "p4": "양산 적용 시점과 비용은 아직 공개되지 않았습니다. 태양광은 충전을 대신하기보다 일상 주행을 조금씩 돕는 보조 전원으로 봐야 합니다."
+  },
+  {
+   "tag": "국내 · 자율주행",
+   "title": "카카오모빌리티, 엔비디아 챌린지 우승",
+   "p2": "카카오모빌리티는 AI 학회 뉴립스 2026과 연계해 엔비디아가 주최한 '자율주행 인과 시나리오 검색 챌린지'에서 종합 1위를 차지했다고 12월 15일 밝혔습니다.",
+   "stats": [
+    "결과 <b>종합 1위</b>",
+    "방식 <b>2단계 검색</b>"
+   ],
+   "p3": "방대한 주행 영상에서 문장으로 입력한 상황에 맞는 장면을 찾는 과제입니다. 후보 영상을 먼저 추리고 비전언어모델로 맥락을 판단하는 2단계 방식으로 고난도 평가에서도 최고점을 받았습니다.",
+   "bars": [
+    [
+     "후보 선별",
+     55,
+     "1단계"
+    ],
+    [
+     "맥락 판단",
+     100,
+     "VLM"
+    ]
+   ],
+   "p4": "좋은 자율주행은 좋은 데이터 선별에서 시작합니다. 돌발 상황의 원인과 결과를 이해하는 검색 기술이 학습 효율과 안전 검증을 함께 높입니다."
+  },
+  {
+   "tag": "해외 · 충전",
+   "title": "지리 AI 충전, 10→70% 4분 30초",
+   "p2": "중국 지리는 차량·배터리·충전소·클라우드·전력망·저장장치를 하나로 묶는 AI 스마트 충전 시스템을 공개했습니다. 스텝펀과 함께 개발한 기술입니다.",
+   "stats": [
+    "10→70% <b>4분 30초</b>",
+    "최대 <b>2,250kW</b>"
+   ],
+   "p3": "AI가 배터리 온도를 30초 앞까지 예측해 출력을 조절하고, 평균 55도·최고 65도 아래 유지를 목표로 합니다. 회사 시험에서 10%에서 70%까지 4분 30초, 최대 출력은 2,250kW였습니다.",
+   "bars": [
+    [
+     "온도 예측",
+     50,
+     "30초 앞"
+    ],
+    [
+     "최대 출력",
+     100,
+     "2,250kW"
+    ]
+   ],
+   "p4": "초고속 충전의 핵심은 속도만이 아니라 열관리입니다. 회사 자체 시험 결과인 만큼, 실제 운영 조건과 배터리 수명 검증이 뒤따라야 합니다."
+  },
+  {
+   "tag": "해외 · 자율주행",
+   "title": "테슬라 주행보조, EU 회원국 찬성",
+   "p2": "유럽연합 회원국들은 12월 15일 기술위원회에서 테슬라 주행보조 시스템의 EU 전역 승인안에 찬성했습니다. 22개국이 찬성하고 1개국이 기권했습니다.",
+   "stats": [
+    "찬성 <b>22개국</b>",
+    "결정 <b>2027년 1월</b>"
+   ],
+   "p3": "유럽형 이름은 '테슬라 어시스티드 드라이빙'으로, 감독형 완전자율주행에 해당합니다. 유럽집행위원회의 공식 결정은 2027년 1월로 예상되며, 대상은 HW4 이후 차량입니다.",
+   "bars": [
+    [
+     "찬성",
+     81,
+     "22개국"
+    ],
+    [
+     "기권",
+     4,
+     "1개국"
+    ]
+   ],
+   "p4": "승인이 나도 운전자는 여전히 책임을 지고 언제든 개입해야 합니다. 국가별 교통법규가 다를 수 있어 실제 사용 가능 범위도 확인해야 합니다."
+  },
+  {
+   "tag": "해외 · 전기차",
+   "title": "전기 BMW M3, CES서 첫 공개",
+   "p2": "BMW그룹은 완전 전기 BMW M3를 2027년 1월 6일 라스베이거스 CES 2027에서 세계 최초로 공개한다고 발표했습니다.",
+   "stats": [
+    "출력 <b>약 625kW</b>",
+    "주행거리 <b>약 650km</b>"
+   ],
+   "p3": "바퀴마다 모터를 둔 4모터 구동으로 예비 수치 출력 약 625kW, 토크 1,200Nm입니다. 800V 배터리 용량은 100kWh를 넘고 WLTP 주행거리는 약 650km로 제시됐습니다.",
+   "bars": [
+    [
+     "출력",
+     100,
+     "625kW"
+    ],
+    [
+     "토크",
+     80,
+     "1,200Nm"
+    ]
+   ],
+   "p4": "수치는 아직 예비 단계입니다. 고성능 전기차일수록 배터리 열관리, 제동, 타이어와 충전 성능까지 함께 검증해야 진짜 성능을 말할 수 있습니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Charging",
+   "title": "Hyundai Group to Grow Chargers to 250,000",
+   "p2": "Hyundai Motor Group said on December 16 it will consolidate its EV charging business under Hyundai Engineering and expand Korean charging infrastructure from about 16,000 units to 250,000 by 2035.",
+   "stats": [
+    "Now <b>about 16,000</b>",
+    "2035 <b>250,000</b>"
+   ],
+   "p3": "Plug and Charge 2.0, which handles authentication, charging and payment on connection, starts with the Genesis GV90 and expands to Hyundai and Kia EVs next year. Charging now starts in about two seconds.",
+   "bars": [
+    [
+     "Now",
+     6,
+     "16k"
+    ],
+    [
+     "2035 goal",
+     100,
+     "250k"
+    ]
+   ],
+   "p4": "Fault response and battery checks during charging matter as much as charger count. The K-VAS system on 25 group EV models monitors temperature, voltage and current in real time."
+  },
+  {
+   "tag": "Korea · Tech",
+   "title": "Kia EV3 Adds 1,700 km a Year From Sunlight",
+   "p2": "Hyundai and Kia are running an EV3 Study Car 2.0 research vehicle based on the small electric SUV to test solar generation and recycled-material technologies.",
+   "stats": [
+    "Yearly <b>about 1,700 km</b>",
+    "Daily <b>about 4.7 km</b>"
+   ],
+   "p3": "Its solar roof could add about 1,700 km a year, or 4.7 km a day on average, based on Seoul sunlight and EV3 efficiency. It also uses 93 recycled or bio-based parts.",
+   "bars": [
+    [
+     "Daily add",
+     28,
+     "4.7 km"
+    ],
+    [
+     "Yearly add",
+     100,
+     "1,700 km"
+    ]
+   ],
+   "p4": "Production timing and cost are not yet disclosed. Solar should be seen as a helper for daily driving, not a replacement for charging."
+  },
+  {
+   "tag": "Korea · Autonomy",
+   "title": "Kakao Mobility Wins NVIDIA AV Challenge",
+   "p2": "Kakao Mobility said on December 15 it took first place overall in NVIDIA's AV Causal Scenario Retrieval Challenge, held with the NeurIPS 2026 AI conference.",
+   "stats": [
+    "Result <b>1st overall</b>",
+    "Method <b>two-stage</b>"
+   ],
+   "p3": "The task was finding scenes matching a written condition in vast driving video. A two-stage method first narrows candidates, then a vision-language model judges context, topping even the hard evaluation.",
+   "bars": [
+    [
+     "Candidates",
+     55,
+     "stage 1"
+    ],
+    [
+     "Context",
+     100,
+     "VLM"
+    ]
+   ],
+   "p4": "Good autonomy starts with good data selection. Search that understands cause and effect in edge cases raises both learning efficiency and safety validation."
+  },
+  {
+   "tag": "Global · Charging",
+   "title": "Geely AI Charging: 10-70% in 4m 30s",
+   "p2": "China's Geely unveiled an AI smart charging system linking vehicle, battery, station, cloud, grid and storage as one network, developed with StepFun.",
+   "stats": [
+    "10-70% <b>4m 30s</b>",
+    "Peak <b>2,250 kW</b>"
+   ],
+   "p3": "The AI predicts battery temperature 30 seconds ahead and adjusts power, aiming below 55°C average and 65°C peak. In company tests, 10% to 70% took 4 minutes 30 seconds at up to 2,250 kW.",
+   "bars": [
+    [
+     "Temp forecast",
+     50,
+     "30 s ahead"
+    ],
+    [
+     "Peak power",
+     100,
+     "2,250 kW"
+    ]
+   ],
+   "p4": "Ultra-fast charging is about heat control, not speed alone. These are company test results, so real operating conditions and battery life still need verification."
+  },
+  {
+   "tag": "Global · Autonomy",
+   "title": "EU States Back Tesla Assisted Driving",
+   "p2": "EU member states backed EU-wide approval of Tesla Assisted Driving in the technical committee on December 15, with 22 countries in favour and one abstention.",
+   "stats": [
+    "In favour <b>22 states</b>",
+    "Decision <b>Jan 2027</b>"
+   ],
+   "p3": "It is the European name for supervised Full Self-Driving. The European Commission's formal decision is expected in January 2027, covering HW4 and later vehicles.",
+   "bars": [
+    [
+     "In favour",
+     81,
+     "22 states"
+    ],
+    [
+     "Abstain",
+     4,
+     "1 state"
+    ]
+   ],
+   "p4": "Even with approval, the driver remains responsible and must intervene at any time. National traffic rules can still limit actual use country by country."
+  },
+  {
+   "tag": "Global · EV",
+   "title": "Electric BMW M3 to Debut at CES",
+   "p2": "BMW Group will give the all-electric BMW M3 its world premiere at CES 2027 in Las Vegas on January 6, 2027.",
+   "stats": [
+    "Output <b>about 625 kW</b>",
+    "Range <b>about 650 km</b>"
+   ],
+   "p3": "Four motors, one per wheel, give preliminary output of about 625 kW and 1,200 Nm of torque. The 800V battery exceeds 100 kWh, with WLTP range around 650 km.",
+   "bars": [
+    [
+     "Output",
+     100,
+     "625 kW"
+    ],
+    [
+     "Torque",
+     80,
+     "1,200 Nm"
+    ]
+   ],
+   "p4": "Figures are still preliminary. For a high-performance EV, battery thermal control, braking, tyres and charging must be verified together before calling it real performance."
+  }
+ ]
+}

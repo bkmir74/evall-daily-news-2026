@@ -1,0 +1,372 @@
+{
+ "date": "2026-12-21",
+ "dateLabel": "2026년 12월 21일",
+ "sceneDir": "img/2026/20261221",
+ "panelScenes": true,
+ "faceX": [
+  [
+   0.27,
+   0.47,
+   0.56,
+   0.41
+  ],
+  [
+   0.243,
+   0.37,
+   0.35,
+   0.35
+  ],
+  [
+   0.25,
+   0.42,
+   0.32,
+   0.32
+  ],
+  [
+   0.243,
+   0.33,
+   0.23,
+   0.64
+  ],
+  [
+   0.22,
+   0.35,
+   0.34,
+   0.29
+  ],
+  [
+   0.168,
+   0.34,
+   0.24,
+   0.48
+  ]
+ ],
+ "sources": [
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261218164900003"
+  },
+  {
+   "name": "서울경제TV",
+   "url": "https://sentv.co.kr/article/view/sentv202612180088"
+  },
+  {
+   "name": "뉴시스",
+   "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261218_0003915620"
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/transportation/nio-launches-500-mile-electric-tourer"
+  },
+  {
+   "name": "Green NCAP",
+   "url": "https://www.greenncap.com/press-releases/driving-home-for-christmas-green-ncap-tests-reveal-how-cold-weather-cuts-ev-range-and-the-simple-habit-that-will-make-your-life-easier/"
+  },
+  {
+   "name": "WebWire",
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=365681"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 시장",
+   "title": "전기차 하면 테슬라, 72.3%",
+   "p1": "전기차 하면 제일 먼저 떠오르는 브랜드, 궁금하시죠? 조사 결과가 나왔습니다.",
+   "p2": "오픈서베이가 12월 20일 발표한 '전기차 트렌드 리포트 2026'에서, 전기차 하면 처음 떠오르는 브랜드로 테슬라를 꼽은 응답이 72.3%였습니다.",
+   "stats": [
+    "테슬라 <b>72.3%</b>",
+    "현대차 <b>14.7%</b>"
+   ],
+   "p3": "현대차는 14.7%, 기아는 6.1%였습니다. 전국 25~59세 1,500명 조사로, 자율주행·소프트웨어 기술 이미지에서도 테슬라가 82.1%로 앞섰습니다.",
+   "bars": [
+    [
+     "테슬라",
+     100,
+     "72.3%"
+    ],
+    [
+     "현대차",
+     20,
+     "14.7%"
+    ],
+    [
+     "기아",
+     8,
+     "6.1%"
+    ]
+   ],
+   "p4": "인지도는 판매와 충전 경험이 만든 결과입니다. 국내 브랜드는 차량 성능만이 아니라 소프트웨어와 서비스 경험으로 경쟁해야 합니다."
+  },
+  {
+   "tag": "국내 · 배터리",
+   "title": "기쎈 전기트럭, 삼성SDI 배터리로",
+   "p1": "전기트럭 배터리, 국내 셀로 바꿨습니다. 기쎈 이야기부터 보시죠.",
+   "p2": "타타대우모빌리티 중형 전기트럭 '기쎈'에 삼성SDI의 21700 원통형 NCA 배터리가 탑재됐습니다. 기존 BYD LFP 배터리를 대체합니다.",
+   "stats": [
+    "용량 <b>152·229kWh</b>",
+    "보조금 <b>4,000만 원</b>"
+   ],
+   "p3": "용량은 약 152kWh와 229kWh 두 가지입니다. 152kWh 모델 국고보조금은 4,000만 원으로, 기존 LFP 모델 1,920만 원의 두 배를 넘습니다.",
+   "bars": [
+    [
+     "기존 LFP 보조금",
+     48,
+     "1,920만 원"
+    ],
+    [
+     "NCA 보조금",
+     100,
+     "4,000만 원"
+    ]
+   ],
+   "p4": "보조금 정책이 배터리 선택을 바꾸는 사례입니다. 상용차는 가격만이 아니라 보조금, 출력, 충전과 정비망까지 함께 계산해야 합니다."
+  },
+  {
+   "tag": "국내 · 소재",
+   "title": "포스코퓨처엠, 양극재에서 음극재로",
+   "p1": "양극재에서 음극재로, 포스코퓨처엠의 방향 전환을 짚어보겠습니다.",
+   "p2": "포스코퓨처엠은 글로벌 배터리사와 4,209억 원 규모 전기차용 흑연 음극재 장기 공급계약을 체결했다고 12월 18일 밝혔습니다.",
+   "stats": [
+    "음극재 <b>4,209억 원</b>",
+    "기존 <b>1조 8,454억 원</b>"
+   ],
+   "p3": "다만 새 수주만은 아닙니다. 2024년 맺은 1조 8,454억 원 하이니켈 양극재 계약을 음극재로 바꾸며 금액이 약 77% 줄었습니다.",
+   "bars": [
+    [
+     "기존 양극재 계약",
+     100,
+     "1조 8,454억"
+    ],
+    [
+     "전환 음극재 계약",
+     23,
+     "4,209억"
+    ]
+   ],
+   "p4": "고객의 조달 전략이 바뀌면 소재 기업의 물량도 바뀝니다. 계약 규모와 함께 품목 전환의 이유를 같이 봐야 합니다."
+  },
+  {
+   "tag": "해외 · 신차",
+   "title": "니오 ET5T, 900V에 805km",
+   "p1": "900V에 805km, 니오 새 투어링 모델이 공개됐습니다.",
+   "p2": "니오는 12월 19일 NIO Day에서 2세대 ET5 투어링을 공개했습니다. 900V 아키텍처와 102kWh 배터리를 적용했습니다.",
+   "stats": [
+    "주행거리 <b>최대 805km</b>",
+    "아키텍처 <b>900V</b>"
+   ],
+   "p3": "CLTC 기준 주행거리는 버전별로 700~805km입니다. 5C 충전과 배터리 교체 방식을 모두 지원하고, 매장 도착은 2027년 3월 예정입니다.",
+   "bars": [
+    [
+     "기본 주행거리",
+     87,
+     "700km"
+    ],
+    [
+     "최대 주행거리",
+     100,
+     "805km"
+    ]
+   ],
+   "p4": "805km는 중국 CLTC 수치라 실주행과 다를 수 있습니다. 고전압 충전과 교체 인프라가 함께 갖춰지는지가 실제 편의성을 가릅니다."
+  },
+  {
+   "tag": "해외 · 겨울 주행",
+   "title": "영하 7도 예열, 평균 64km 더",
+   "p1": "영하 7도, 예열 하나로 주행거리가 얼마나 달라질까요?",
+   "p2": "Green NCAP은 전기차 21대를 영하 7도에서 시험했습니다. 반복 냉간 출발 시 계산 주행거리는 평균 406km에서 226km로 줄었습니다.",
+   "stats": [
+    "시험 차량 <b>21대</b>",
+    "예열 효과 <b>+64km</b>"
+   ],
+   "p3": "충전 케이블을 꽂은 채 미리 예열하면 평균 289km로, 냉간 출발보다 약 64km 늘었습니다. 난방 에너지를 배터리 대신 전력망에서 쓰는 효과입니다.",
+   "bars": [
+    [
+     "냉간 출발",
+     78,
+     "226km"
+    ],
+    [
+     "예열 후 출발",
+     100,
+     "289km"
+    ]
+   ],
+   "p4": "겨울에는 출발 15~20분 전 플러그인 예열이 기본입니다. 짧은 이동을 반복할수록 예열의 이득이 커집니다."
+  },
+  {
+   "tag": "해외 · 소프트웨어",
+   "title": "폴스타 4, 음성 명령 32개",
+   "p1": "폴스타 4에 음성 명령 32개가 들어갑니다. 어떻게 쓰는지 보시죠.",
+   "p2": "폴스타와 구글은 폴스타 4에 제미나이 기반 맞춤형 차량 동작을 도입했습니다. 시작부터 32개 음성 명령을 지원합니다.",
+   "stats": [
+    "음성 명령 <b>32개</b>",
+    "대상 <b>폴스타 4</b>"
+   ],
+   "p3": "충전 한도와 충전 전류 설정, 원페달 주행, 스포츠 모드, 차일드 록 등을 터치스크린 없이 말로 바꿀 수 있습니다.",
+   "bars": [
+    [
+     "지원 명령",
+     100,
+     "32개"
+    ],
+    [
+     "터치 조작",
+     10,
+     "줄이기"
+    ]
+   ],
+   "p4": "음성 제어의 가치는 편의보다 시선 분산 감소에 있습니다. 안전 관련 설정을 말로 바꿀 때는 확인 절차가 함께 있어야 합니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Market",
+   "title": "Tesla First to Mind, at 72.3%",
+   "p1": "Which EV brand comes to mind first? A new survey has the answer.",
+   "p2": "In OpenSurvey's Electric Vehicle Trend Report 2026, released December 20, 72.3% of Korean respondents named Tesla as the first EV brand that came to mind.",
+   "stats": [
+    "Tesla <b>72.3%</b>",
+    "Hyundai <b>14.7%</b>"
+   ],
+   "p3": "Hyundai Motor drew 14.7% and Kia 6.1% in the survey of 1,500 people aged 25 to 59. Tesla also led on autonomy and software image, at 82.1%.",
+   "bars": [
+    [
+     "Tesla",
+     100,
+     "72.3%"
+    ],
+    [
+     "Hyundai",
+     20,
+     "14.7%"
+    ],
+    [
+     "Kia",
+     8,
+     "6.1%"
+    ]
+   ],
+   "p4": "Recognition is built by sales and charging experience. Korean brands must compete on software and service, not vehicle hardware alone."
+  },
+  {
+   "tag": "Korea · Battery",
+   "title": "GIXEN Truck Switches\nto Samsung SDI Cells",
+   "p1": "A Korean electric truck just switched to Korean cells. Let's look.",
+   "p2": "Tata Daewoo Mobility's GIXEN medium-duty electric truck now uses Samsung SDI 21700 cylindrical NCA batteries, replacing BYD LFP cells.",
+   "stats": [
+    "Capacity <b>152/229 kWh</b>",
+    "Subsidy <b>40M won</b>"
+   ],
+   "p3": "Capacity is about 152 kWh or 229 kWh. The 152 kWh model's national subsidy is 40 million won, more than double the previous LFP model's 19.2 million.",
+   "bars": [
+    [
+     "Old LFP subsidy",
+     48,
+     "19.2M won"
+    ],
+    [
+     "NCA subsidy",
+     100,
+     "40M won"
+    ]
+   ],
+   "p4": "Subsidy policy can change battery choices. For commercial EVs, count subsidy, output, charging and service together, not price alone."
+  },
+  {
+   "tag": "Korea · Materials",
+   "title": "POSCO Future M Shifts\nCathode to Anode",
+   "p1": "From cathode to anode — POSCO Future M is changing direction.",
+   "p2": "POSCO Future M said on December 18 it signed a long-term deal worth 420.9 billion won to supply graphite anode material for EVs.",
+   "stats": [
+    "Anode <b>420.9B won</b>",
+    "Before <b>1.8454T won</b>"
+   ],
+   "p3": "It is not simply a new order. A 2024 high-nickel cathode contract worth 1.8454 trillion won was converted to anode supply, cutting value by about 77%.",
+   "bars": [
+    [
+     "Old cathode deal",
+     100,
+     "1,845.4B"
+    ],
+    [
+     "New anode deal",
+     23,
+     "420.9B"
+    ]
+   ],
+   "p4": "When a customer's sourcing strategy changes, material volumes change too. Read the contract size together with the reason for the switch."
+  },
+  {
+   "tag": "Global · New EV",
+   "title": "NIO ET5 Touring: 900V, 805 km",
+   "p1": "900 volts and 805 km: NIO's new touring model is here.",
+   "p2": "NIO unveiled the second-generation ET5 Touring on December 19, with a 900-volt architecture and a 102 kWh battery.",
+   "stats": [
+    "Range <b>up to 805 km</b>",
+    "System <b>900V</b>"
+   ],
+   "p3": "CLTC range is 700 to 805 km by version. It supports both 5C charging and battery swapping, with store arrival planned for March 2027.",
+   "bars": [
+    [
+     "Base range",
+     87,
+     "700 km"
+    ],
+    [
+     "Max range",
+     100,
+     "805 km"
+    ]
+   ],
+   "p4": "The 805 km figure is China's CLTC rating, not a real-world promise. High-voltage charging and swap infrastructure will decide daily convenience."
+  },
+  {
+   "tag": "Global · Winter Range",
+   "title": "Preheating at -7°C\nAdds 64 km on Average",
+   "p1": "At minus seven degrees, how much range does preheating save?",
+   "p2": "Green NCAP tested 21 EVs at minus 7 degrees Celsius. With repeated cold starts, calculated range fell on average from 406 km to 226 km.",
+   "stats": [
+    "Cars tested <b>21</b>",
+    "Preheat gain <b>+64 km</b>"
+   ],
+   "p3": "Preheating while plugged in raised the average to 289 km, about 64 km more. Heating energy comes from the grid instead of the battery.",
+   "bars": [
+    [
+     "Cold start",
+     78,
+     "226 km"
+    ],
+    [
+     "Preheated",
+     100,
+     "289 km"
+    ]
+   ],
+   "p4": "In winter, plug-in preheating 15 to 20 minutes before departure should be routine. The gain grows with repeated short trips."
+  },
+  {
+   "tag": "Global · Software",
+   "title": "Polestar 4 Gets\n32 Voice Commands",
+   "p1": "Polestar 4 is getting 32 voice commands. Here's how they work.",
+   "p2": "Polestar and Google introduced Gemini-based Custom Vehicle Actions in the Polestar 4, launching with 32 voice commands.",
+   "stats": [
+    "Commands <b>32</b>",
+    "Model <b>Polestar 4</b>"
+   ],
+   "p3": "Drivers can set charging limits and current, change One Pedal Drive, select Sport mode and operate child locks without the touchscreen.",
+   "bars": [
+    [
+     "Voice commands",
+     100,
+     "32"
+    ],
+    [
+     "Touch steps",
+     10,
+     "fewer"
+    ]
+   ],
+   "p4": "The value is less about convenience than keeping eyes on the road. Safety-related settings changed by voice still need clear confirmation."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-10",
+ "dateLabel": "2026년 12월 10일",
+ "sceneDir": "img/2026/20261210",
+ "sources": [
+  {
+   "name": "서울신문",
+   "url": "https://seoul.co.kr/news/economy/car/2026/12/09/20261209030001"
+  },
+  {
+   "name": "아시아투데이",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010002805"
+  },
+  {
+   "name": "뉴시스",
+   "url": "https://nwww.newsis.com/view/NISX20261208_0003900585"
+  },
+  {
+   "name": "EY",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/global-electric-vehicle-demand-rebounds-with-1-in-5-considering-an-ev-for-some-surprising-reasons-ey-research-finds"
+  },
+  {
+   "name": "PKRevenue",
+   "url": "https://pkrevenue.com/byd-overtakes-tesla-in-four-major-european-markets-in-november-2026/"
+  },
+  {
+   "name": "FuelPrice",
+   "url": "https://fuelprice.co.in/news/meil-hyderabad-ev-hub-december-2026"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 시장",
+   "title": "내년 국내 생산 405만 대, 중국산 압박 거세다",
+   "p2": "2027년 국내 자동차 생산은 405만 대로, 2026년보다 1.2% 감소할 전망입니다.",
+   "stats": [
+    "2027년 <b>405만 대</b>",
+    "전년 대비 <b>-1.2%</b>"
+   ],
+   "p3": "1~10월 국내 판매 승용 EV의 43.2%가 중국산이었습니다. 지커는 대형 PHEV SUV 8X를 내년에 한국에 출시합니다.",
+   "bars": [
+    [
+     "중국산 비중",
+     43.2,
+     "43.2%"
+    ]
+   ],
+   "p4": "생산 감소를 막으려면 정책 지원과 내수 활성화가 필요합니다. 충전 안전 교육도 함께 가야 합니다."
+  },
+  {
+   "tag": "국내 · 신차",
+   "title": "싼타페 EREV 965km, 코나·PV7 신차 공세",
+   "p2": "더 뉴 싼타페 EREV는 1회 충전과 주유로 965km 이상 달립니다. 2027년 상반기 미국에 먼저 출시합니다.",
+   "stats": [
+    "주행거리 <b>965km+</b>",
+    "출시 <b>2027년 상반기</b>"
+   ],
+   "p3": "코나 풀체인지도 2027년 상반기, 기아 스포티지 6세대와 대형 전동화 PBV PV7은 2027년 하반기 국내와 유럽에 출시합니다.",
+   "bars": [
+    [
+     "싼타페 EREV",
+     96.5,
+     "965km"
+    ]
+   ],
+   "p4": "주행거리 경쟁이 길어질수록 충전과 배터리 안전 기준을 함께 높여야 합니다."
+  },
+  {
+   "tag": "국내 · 충전",
+   "title": "KTX역 주차장이 이동형 발전소로 변한다",
+   "p2": "동서발전과 코레일이 전국 철도역 주차장에 양방향 충전기 V2G를 설치합니다. 주차된 EV가 전력을 되팝니다.",
+   "stats": [
+    "전주역 급속 <b>2기</b>",
+    "V2G <b>14기</b>"
+   ],
+   "p3": "전주역에는 급속충전기 2기와 V2G 14기가 이미 운영 중입니다. 2027년에는 울산·서대구·오송으로 확대됩니다.",
+   "bars": [
+    [
+     "V2G 운영",
+     14,
+     "14기"
+    ]
+   ],
+   "p4": "차가 발전소가 되면 전력 피크도 줄일 수 있습니다. 방전 안전 기준을 먼저 세워야 합니다."
+  },
+  {
+   "tag": "해외 · 수요",
+   "title": "글로벌 EV 수요 반등, 5명 중 1명이 EV를 고려합니다",
+   "p2": "EY 조사에서 BEV 선호는 14%에서 22%로 올랐습니다. 구매 희망자 5명 중 1명이 EV를 고려합니다.",
+   "stats": [
+    "BEV 선호 <b>14% → 22%</b>",
+    "<b>5명 중 1명</b> 고려"
+   ],
+   "p3": "34개국 22,090명을 조사했고, 32개 비교 시장 중 31곳에서 선호가 올랐습니다. 내연기관 선호는 50%에서 38%로 내렸습니다.",
+   "bars": [
+    [
+     "BEV 선호",
+     22,
+     "22%"
+    ],
+    [
+     "내연기관 선호",
+     38,
+     "38%"
+    ]
+   ],
+   "p4": "수요가 돌아올수록 충전 인프라와 안전 교육이 구매 결정의 기준이 됩니다."
+  },
+  {
+   "tag": "해외 · 시장",
+   "title": "BYD, 유럽 4대 시장에서 테슬라 추월",
+   "p2": "2026년 11월 영국·독일·이탈리아·스페인에서 BYD는 24,751대, 테슬라는 16,505대를 등록했습니다.",
+   "stats": [
+    "BYD <b>24,751대</b>",
+    "테슬라 <b>16,505대</b>"
+   ],
+   "p3": "다만 순수 전기차만 보면 독일·이탈리아·스페인에서는 테슬라가 여전히 우위입니다. BYD의 우위는 PHEV가 이끌었습니다.",
+   "bars": [
+    [
+     "BYD",
+     100,
+     "24,751"
+    ],
+    [
+     "테슬라",
+     67,
+     "16,505"
+    ]
+   ],
+   "p4": "2026.12.01부터 EU 세이프가드 쿼터가 적용됩니다. 이제는 충전과 서비스 경쟁입니다."
+  },
+  {
+   "tag": "해외 · 투자",
+   "title": "인도 MEIL, 1조 원 EV 허브 착공",
+   "p2": "MEIL이 2026년 12월 9일 하이데라바드 시타람푸르 400에이커 부지에서 EV 허브를 착공했습니다.",
+   "stats": [
+    "부지 <b>400에이커</b>",
+    "투자 <b>약 1조 원</b>"
+   ],
+   "p3": "투자 규모는 ₹10,000 Cr, 약 1조 원입니다. 차량 생산과 R&D, 충전기, 부품 생태계까지 함께 만듭니다.",
+   "bars": [
+    [
+     "투자 규모",
+     100,
+     "₹10,000 Cr"
+    ]
+   ],
+   "p4": "일자리 10,000개 이상이 전망됩니다. 생산 확대만큼 안전 인력 양성도 함께 가야 합니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Market",
+   "title": "Korea Output Seen at 4.05M as Chinese Pressure Grows",
+   "p2": "Korea's auto output is forecast at 4.05 million units in 2027, down 1.2% from 2026.",
+   "stats": [
+    "2027 <b>4.05M units</b>",
+    "Year on year <b>-1.2%</b>"
+   ],
+   "p3": "Chinese-made models took 43.2% of passenger EV sales from January to October. Zeekr plans to launch the large PHEV SUV 8X in Korea next year.",
+   "bars": [
+    [
+     "Chinese-made",
+     43.2,
+     "43.2%"
+    ]
+   ],
+   "p4": "Policy support and stronger domestic demand are needed. Charging safety education must go with them."
+  },
+  {
+   "tag": "Korea · New Cars",
+   "title": "Santa Fe EREV 965 km, Kona and PV7 Lead New-Car Push",
+   "p2": "The new Santa Fe EREV travels over 965 km on one charge and tank. It launches first in the United States in the first half of 2027.",
+   "stats": [
+    "Range <b>965 km+</b>",
+    "Launch <b>H1 2027</b>"
+   ],
+   "p3": "The Kona full change also arrives in the first half of 2027. Kia's sixth-generation Sportage and large electric PBV, the PV7, follow in Korea and Europe in the second half of 2027.",
+   "bars": [
+    [
+     "Santa Fe EREV",
+     96.5,
+     "965 km"
+    ]
+   ],
+   "p4": "As range competition grows, charging and battery safety standards must rise with it."
+  },
+  {
+   "tag": "Korea · Charging",
+   "title": "KTX Stations Become Mobile Power Plants",
+   "p2": "Dongseo Power and Korail will install bidirectional V2G chargers at railway station car parks nationwide. Parked EVs will sell power back to the grid.",
+   "stats": [
+    "Jeonju fast <b>2 units</b>",
+    "V2G <b>14 units</b>"
+   ],
+   "p3": "Jeonju Station already operates 2 fast chargers and 14 V2G units. The network expands to Ulsan, Seodaegu and Osong in 2027.",
+   "bars": [
+    [
+     "V2G in operation",
+     14,
+     "14 units"
+    ]
+   ],
+   "p4": "When cars become power plants, peak demand can fall too. Discharge safety standards must come first."
+  },
+  {
+   "tag": "Global · Demand",
+   "title": "Global EV Demand Rebounds, 1 in 5 Considering an EV",
+   "p2": "In the EY survey, BEV preference rose from 14% to 22%. One in five prospective buyers is considering an EV.",
+   "stats": [
+    "BEV preference <b>14% → 22%</b>",
+    "<b>1 in 5</b> considering"
+   ],
+   "p3": "The survey covered 22,090 people in 34 countries, and preference rose in 31 of 32 comparison markets. ICE preference fell from 50% to 38%.",
+   "bars": [
+    [
+     "BEV preference",
+     22,
+     "22%"
+    ],
+    [
+     "ICE preference",
+     38,
+     "38%"
+    ]
+   ],
+   "p4": "As demand returns, charging infrastructure and safety education become buying criteria."
+  },
+  {
+   "tag": "Global · Market",
+   "title": "BYD Overtakes Tesla in Four European Markets",
+   "p2": "In November 2026, BYD registered 24,751 units across the UK, Germany, Italy and Spain, against Tesla's 16,505.",
+   "stats": [
+    "BYD <b>24,751</b>",
+    "Tesla <b>16,505</b>"
+   ],
+   "p3": "On pure BEVs alone, however, Tesla still leads in Germany, Italy and Spain. BYD's edge was led by PHEVs.",
+   "bars": [
+    [
+     "BYD",
+     100,
+     "24,751"
+    ],
+    [
+     "Tesla",
+     67,
+     "16,505"
+    ]
+   ],
+   "p4": "EU safeguard quotas have applied since 2026.12.01. Now the contest is charging and service."
+  },
+  {
+   "tag": "Global · Investment",
+   "title": "MEIL Breaks Ground on Hyderabad EV Hub",
+   "p2": "MEIL broke ground on its EV hub on 400 acres at Sitarampur, Hyderabad, on December 9, 2026.",
+   "stats": [
+    "Site <b>400 acres</b>",
+    "Investment <b>₹10,000 Cr</b>"
+   ],
+   "p3": "The investment is ₹10,000 Cr, about 1 trillion won, covering vehicle production, R&D, chargers and a parts ecosystem.",
+   "bars": [
+    [
+     "Investment",
+     100,
+     "₹10,000 Cr"
+    ]
+   ],
+   "p4": "More than 10,000 jobs are expected. Workforce safety training must grow with production."
+  }
+ ]
+}

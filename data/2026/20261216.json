@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-16",
+ "dateLabel": "2026년 12월 16일",
+ "sceneDir": "img/2026/20261216",
+ "sources": [
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261214136900003"
+  },
+  {
+   "name": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261214161600004"
+  },
+  {
+   "name": "The Elec",
+   "url": "https://www.thelec.net/news/articleView.html?idxno=16471"
+  },
+  {
+   "name": "Charged EVs",
+   "url": "https://chargedevs.com/newswire/mahle-works-with-bmw-on-autonomous-ev-charging-and-parking-pilot/"
+  },
+  {
+   "name": "NXP",
+   "url": "https://www.nxp.jp/company/about-nxp/newsroom/NW-NXP-SOFTWARE-FREE-BATTERY-CHANGAN"
+  },
+  {
+   "name": "Law360",
+   "url": "https://www.law360.co.uk/articles/2565589/mercedes-benz-sued-over-ev-high-voltage-battery-fire-risk"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 안전",
+   "title": "배터리 안전 1등급, BMW iX3뿐",
+   "p2": "국토교통부와 자동차안전연구원이 12월 15일 공개한 2026년 자동차안전도평가에서 전기차 6종 중 배터리 안전성 1등급은 BMW iX3 한 종뿐이었습니다.",
+   "stats": [
+    "iX3 <b>99.2점</b>",
+    "5등급 <b>4종</b>"
+   ],
+   "p3": "iX3는 99.2점, 기아 PV5는 76.2점으로 2등급이었습니다. 현대 ST1, BYD 돌핀, 볼보 EX30, 폴스타4는 모두 최하위 5등급이었습니다.",
+   "bars": [
+    [
+     "BMW iX3",
+     99,
+     "99.2점"
+    ],
+    [
+     "기아 PV5",
+     76,
+     "76.2점"
+    ],
+    [
+     "EX30·폴스타4",
+     13,
+     "12.5점"
+    ]
+   ],
+   "p4": "배터리관리시스템 70점과 충돌 후 안전성 30점을 따로 공개한 것은 진전입니다. 다만 종합등급에 빠지는 만큼, 소비자가 이 점수를 직접 확인해야 합니다."
+  },
+  {
+   "tag": "국내 · 화재안전",
+   "title": "전동킥보드 화재, 물수조로 1~2분 진압",
+   "p2": "서울시 소방재난본부는 개인형 이동장치 리튬이온배터리 화재용 소화수조를 전국 최초로 개발해 서울 모든 소방서에 보급했다고 12월 15일 밝혔습니다.",
+   "stats": [
+    "보급 <b>54세트</b>",
+    "침수 진압 <b>1~2분</b>"
+   ],
+   "p3": "열폭주 전기자전거 배터리를 수조에 담그자 1~2분 만에 꺼지고 안정화됐습니다. 물을 뿌리는 방식은 약 17분, 조치 없이 꺼지기까지는 약 27분이 걸렸습니다.",
+   "bars": [
+    [
+     "침수 소화",
+     7,
+     "1~2분"
+    ],
+    [
+     "주수 소화",
+     63,
+     "약 17분"
+    ],
+    [
+     "무조치",
+     100,
+     "약 27분"
+    ]
+   ],
+   "p4": "작은 배터리도 실내에서는 큰 화재가 될 수 있습니다. 진압 장비만큼 충전 장소와 배터리 상태 점검, 재발화 감시가 중요합니다."
+  },
+  {
+   "tag": "국내 · 자율주행",
+   "title": "포엔, 웨이모 자율주행차 배터리 공급",
+   "p2": "현대차 사내벤처 포엔이 웨이모 레벨4 자율주행차의 12V 저전압 배터리 팩을 개발·제조하고, 유라코퍼레이션이 전장 부품을 맡는 것으로 보도됐습니다.",
+   "stats": [
+    "현재 <b>12V</b>",
+    "차세대 <b>48V</b>"
+   ],
+   "p3": "포엔은 경기도 화성공장 자동화 라인에서 양산을 시작했습니다. 두 회사는 48V 리튬 배터리도 개발 중이며, 내년 양산이 예정된 것으로 전해졌습니다.",
+   "bars": [
+    [
+     "12V 양산",
+     100,
+     "시작"
+    ],
+    [
+     "48V 개발",
+     55,
+     "시제품"
+    ]
+   ],
+   "p4": "저전압 배터리는 자율주행 컴퓨터와 센서를 깨우는 핵심 전원입니다. 주행용 배터리만큼 이중화와 고장 진단이 중요합니다."
+  },
+  {
+   "tag": "해외 · 충전",
+   "title": "BMW, 자율주차·무선충전 시범 운행",
+   "p2": "독일 부품업체 말레는 BMW그룹과 자율주차와 자동 무선충전을 결합한 파크 앤 차지 기술을 시범 적용하고 있다고 12월 15일 보도됐습니다.",
+   "stats": [
+    "출력 <b>최대 11kW</b>",
+    "효율 <b>92%+</b>"
+   ],
+   "p3": "차량 카메라로 충전 주차면을 찾고 정밀 위치를 맞춘 뒤 최대 11kW로 비접촉 충전합니다. 실제 차량 조건에서 효율은 92%를 넘고 양방향 충전도 지원합니다.",
+   "bars": [
+    [
+     "무선충전 효율",
+     92,
+     "92%+"
+    ],
+    [
+     "시험대 용량",
+     100,
+     "30kW"
+    ]
+   ],
+   "p4": "편의성의 핵심은 정렬 정확도입니다. 이물질 감지, 전자기장 차폐, 충전 중단 조건까지 함께 검증해야 안전합니다."
+  },
+  {
+   "tag": "해외 · 배터리기술",
+   "title": "배터리팩 속 소프트웨어, 아예 없앴다",
+   "p2": "NXP는 창안의 네보 Q06가 배터리팩 안에 소프트웨어를 두지 않는 구조를 양산차에 처음 적용했다고 밝혔습니다.",
+   "stats": [
+    "적용 <b>네보 Q06</b>",
+    "양산 <b>세계 첫 사례</b>"
+   ],
+   "p3": "충전 상태·수명 추정, 고장 진단, 제어 판단은 차량 도메인 컨트롤러가 맡습니다. 팩은 셀 감지, 모니터링, 작동 기능에 집중합니다.",
+   "bars": [
+    [
+     "팩 소프트웨어",
+     0,
+     "없음"
+    ],
+    [
+     "중앙 제어",
+     100,
+     "컨트롤러"
+    ]
+   ],
+   "p4": "업데이트와 통합 관리는 쉬워질 수 있지만, 중앙 컨트롤러 고장이 배터리 판단에 미치는 영향과 고장 격리 설계를 검증해야 합니다."
+  },
+  {
+   "tag": "해외 · 안전",
+   "title": "벤츠 EQB 화재 위험, 집단소송 제기",
+   "p2": "미국 델라웨어 연방법원에 메르세데스-벤츠 EQB 약 12,000대의 고전압 배터리 화재 위험을 주장하는 집단소송이 제기됐다고 보도됐습니다.",
+   "stats": [
+    "소송 대상 <b>약 12,000대</b>",
+    "리콜 <b>11,895대</b>"
+   ],
+   "p3": "원고 측은 주행·주차·충전 중 화재 가능성을 주장하지만, 법원이 아직 결함을 확정하거나 집단소송을 인증한 것은 아닙니다.",
+   "bars": [
+    [
+     "소송 대상",
+     100,
+     "약 12,000대"
+    ],
+    [
+     "미국 리콜",
+     99,
+     "11,895대"
+    ]
+   ],
+   "p4": "앞서 미국에서는 EQB 11,895대가 리콜됐고, 조치 전 충전 80% 제한과 실외 주차가 권고됐습니다. 소유자는 차량별 리콜 완료 여부를 확인해야 합니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Safety",
+   "title": "Only BMW iX3 Earns Top Battery-Safety Grade",
+   "p2": "In Korea's 2026 KNCAP results released on December 15, the BMW iX3 was the only one of six EVs to earn the top battery-safety grade.",
+   "stats": [
+    "iX3 <b>99.2</b>",
+    "Grade 5 <b>4 models</b>"
+   ],
+   "p3": "The iX3 scored 99.2 points and Kia's PV5 scored 76.2 for Grade 2. The Hyundai ST1, BYD Dolphin, Volvo EX30 and Polestar 4 all received the lowest Grade 5.",
+   "bars": [
+    [
+     "BMW iX3",
+     99,
+     "99.2"
+    ],
+    [
+     "Kia PV5",
+     76,
+     "76.2"
+    ],
+    [
+     "EX30 · Polestar 4",
+     13,
+     "12.5"
+    ]
+   ],
+   "p4": "Publishing battery management and post-crash safety separately is progress. Because the score is excluded from the overall grade, buyers should check it directly."
+  },
+  {
+   "tag": "Korea · Fire Safety",
+   "title": "Seoul Dunks E-Scooter Fires Out in 1-2 Minutes",
+   "p2": "Seoul's fire headquarters said on December 15 that it developed Korea's first suppression water tank for lithium-ion batteries in personal mobility devices and deployed it to every Seoul fire station.",
+   "stats": [
+    "Deployed <b>54 sets</b>",
+    "Submersion <b>1-2 min</b>"
+   ],
+   "p3": "In tests, submerging a thermal-runaway e-bike battery extinguished and stabilized it in one to two minutes, versus about 17 minutes with water spray and 27 minutes with no action.",
+   "bars": [
+    [
+     "Submersion",
+     7,
+     "1-2 min"
+    ],
+    [
+     "Water spray",
+     63,
+     "~17 min"
+    ],
+    [
+     "No action",
+     100,
+     "~27 min"
+    ]
+   ],
+   "p4": "Even a small battery can become a major indoor fire. Charging location, battery condition checks and re-ignition monitoring matter as much as suppression gear."
+  },
+  {
+   "tag": "Korea · Autonomy",
+   "title": "POEN to Supply Batteries for Waymo Cars",
+   "p2": "Hyundai Motor in-house venture POEN is reported to develop and manufacture 12V low-voltage battery packs for Waymo Level 4 cars, with Yura Corp. handling electronic components.",
+   "stats": [
+    "Now <b>12V</b>",
+    "Next <b>48V</b>"
+   ],
+   "p3": "POEN has begun mass production on an automated line at its Hwaseong plant in Gyeonggi Province. The partners are also developing 48V lithium batteries, reportedly for production next year.",
+   "bars": [
+    [
+     "12V output",
+     100,
+     "started"
+    ],
+    [
+     "48V dev.",
+     55,
+     "prototype"
+    ]
+   ],
+   "p4": "The low-voltage battery wakes the autonomy computer and sensors. Redundancy and fault diagnostics matter as much as they do for the traction battery."
+  },
+  {
+   "tag": "Global · Charging",
+   "title": "BMW Pilots Self-Parking Wireless Charging",
+   "p2": "German supplier Mahle is piloting Park & Charge technology with BMW Group, combining autonomous parking with automatic wireless charging, it was reported on December 15.",
+   "stats": [
+    "Power <b>up to 11 kW</b>",
+    "Efficiency <b>92%+</b>"
+   ],
+   "p3": "The car uses its cameras to find a charging space and align precisely, then charges contactlessly at up to 11 kW. Efficiency exceeds 92% in real vehicle conditions, with bidirectional charging supported.",
+   "bars": [
+    [
+     "Efficiency",
+     92,
+     "92%+"
+    ],
+    [
+     "Test bench",
+     100,
+     "30 kW"
+    ]
+   ],
+   "p4": "Alignment accuracy is the key to convenience. Foreign-object detection, electromagnetic shielding and charge-stop conditions must be verified together."
+  },
+  {
+   "tag": "Global · Battery Tech",
+   "title": "A Battery Pack With No Software Inside",
+   "p2": "NXP says Changan's Nevo Q06 is the first production vehicle with a battery pack that carries no software inside it.",
+   "stats": [
+    "Vehicle <b>Nevo Q06</b>",
+    "Production <b>first</b>"
+   ],
+   "p3": "State-of-charge and health estimation, fault diagnostics and control decisions run in the vehicle domain controller. The pack focuses on cell sensing, monitoring and actuation.",
+   "bars": [
+    [
+     "Pack software",
+     0,
+     "none"
+    ],
+    [
+     "Central ctrl",
+     100,
+     "domain"
+    ]
+   ],
+   "p4": "Updates and integrated control may get easier, but engineers must verify how a central-controller fault affects battery decisions and how faults are isolated."
+  },
+  {
+   "tag": "Global · Safety",
+   "title": "Mercedes EQB Fire Risk Faces Class Action",
+   "p2": "A proposed class action filed in Delaware federal court alleges high-voltage battery fire risk in about 12,000 Mercedes-Benz EQB vehicles, according to reports.",
+   "stats": [
+    "Alleged scope <b>about 12,000</b>",
+    "Recall <b>11,895</b>"
+   ],
+   "p3": "Plaintiffs allege fire risk while driving, parked or charging, but a court has not confirmed a defect or certified the class action.",
+   "bars": [
+    [
+     "Alleged",
+     100,
+     "~12,000"
+    ],
+    [
+     "U.S. recall",
+     99,
+     "11,895"
+    ]
+   ],
+   "p4": "Earlier, 11,895 EQBs were recalled in the United States, with owners advised to cap charging at 80% and park outdoors until repair. Owners should verify recall completion by vehicle."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-11",
+ "dateLabel": "2026년 12월 11일",
+ "sceneDir": "img/2026/20261211",
+ "sources": [
+  {
+   "name": "EvPrice",
+   "url": "https://evprice.co.kr/news/view/168"
+  },
+  {
+   "name": "조선비즈",
+   "url": "https://www.chosun.com/economy/industry-company/2026/12/10/MQ4GIMRUMUZGGNZXMNRTAYRXGQ/"
+  },
+  {
+   "name": "Logbrix",
+   "url": "https://www.logbrix.com/2026/12/2027-ev-subsidy-430k-battery-lease-ioniq5.html"
+  },
+  {
+   "name": "The Global European",
+   "url": "https://www.theglobaleuropean.com/article/961618422-france-germany-fuel-europe-s-record-breaking-ev-growth"
+  },
+  {
+   "name": "The CODEW",
+   "url": "https://www.thecodew.com/2026/12/electric-vehicle-watch-december-10.html"
+  },
+  {
+   "name": "매일경제",
+   "url": "https://www.mk.co.kr/en/world/12231230"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · 정책",
+   "title": "전기차 값, 최대 400만 원 내릴까",
+   "p2": "12월 10일 정부가 국내생산세액공제 TF 첫 회의를 열었습니다. 업계는 대당 400만 원, 정부 안팎에선 250만 원 안팎을 거론합니다.",
+   "stats": [
+    "업계 요구 <b>400만 원</b>",
+    "정부 검토 <b>250만 원</b>"
+   ],
+   "p3": "국산 승용 EV 내수 점유율은 2022년 69.0%에서 올해 1~10월 49.0%로 떨어졌습니다. 현대차·기아 11월 판매는 한 달 만에 51.3% 줄었습니다.",
+   "bars": [
+    [
+     "국산 점유율",
+     49,
+     "49.0%"
+    ]
+   ],
+   "p4": "세액공제가 가격표 인하로 이어지려면 시행령이 관건입니다. 소비자에게 돌아가는 혜택인지 끝까지 확인해야 합니다."
+  },
+  {
+   "tag": "국내 · 시장",
+   "title": "포르쉐코리아, 전기차 비중 내연기관 첫 추월",
+   "p2": "올해 상반기 포르쉐코리아 판매에서 순수 전기차 비중이 43%로, 내연기관차 34%를 처음 넘었습니다.",
+   "stats": [
+    "순수 전기차 <b>43%</b>",
+    "내연기관 <b>34%</b>"
+   ],
+   "p3": "카이엔 일렉트릭은 출시 48일 만에 626대 신규 등록을 기록했습니다. 11월 신규 등록 1,050대로 올해 월간 최대 실적입니다.",
+   "bars": [
+    [
+     "순수 전기차",
+     43,
+     "43%"
+    ],
+    [
+     "내연기관",
+     34,
+     "34%"
+    ]
+   ],
+   "p4": "고급 브랜드에서도 전동화가 대세가 됐습니다. 성능과 충전 인프라가 함께 가야 선택권이 넓어집니다."
+  },
+  {
+   "tag": "국내 · 정책",
+   "title": "배터리 빌려 타는 전기차,\n아이오닉 5는 2,700만 원대",
+   "p2": "2027년 1월부터 국산 전기차 2,000대에 배터리 구독제가 시범 적용됩니다. 배터리값 약 2,000만 원을 빼면 아이오닉 5는 2,700만 원대입니다.",
+   "stats": [
+    "시범 물량 <b>2,000대</b>",
+    "아이오닉 5 <b>2,700만 원대</b>"
+   ],
+   "p3": "2027년 전기차 보조금은 43만 대로, 올해 30만 대에서 13만 대 늘었습니다. 구독료는 월 20만 원 안팎이 거론됩니다.",
+   "bars": [
+    [
+     "보조금 물량",
+     43,
+     "43만 대"
+    ]
+   ],
+   "p4": "차값의 40%가 배터리입니다. 구독제가 정착하면 초기 구매 문턱이 크게 낮아집니다."
+  },
+  {
+   "tag": "해외 · 시장",
+   "title": "글로벌 EV 11월 226만 대, 유럽이 이끌었다",
+   "p2": "11월 글로벌 EV 판매는 226만 대로 전년보다 11% 늘며 올해 월간 최고를 기록했습니다. 1~11월 누적은 1,990만 대입니다.",
+   "stats": [
+    "11월 <b>226만 대</b>",
+    "전년 대비 <b>+11%</b>"
+   ],
+   "p3": "유럽은 55만 대로 34% 늘었습니다. 프랑스는 81% 급증해 8만 7,000대, 독일은 13만 2,000대로 올해 최고를 기록했습니다.",
+   "bars": [
+    [
+     "유럽",
+     34,
+     "+34%"
+    ],
+    [
+     "프랑스",
+     81,
+     "+81%"
+    ]
+   ],
+   "p4": "중국은 내수가 주춤해도 수출로 버팁니다. 이제 경쟁은 가격과 충전, 서비스로 옮겨가고 있습니다."
+  },
+  {
+   "tag": "해외 · 투자",
+   "title": "빈패스트, 멕시코 공장 3억7천만 달러에 인수",
+   "p2": "빈패스트가 닛산-메르세데스 합작 공장 COMPAS를 약 3억7천만 달러에 인수하기로 했습니다. 2027년 1분기 마무리가 목표입니다.",
+   "stats": [
+    "인수가 <b>3억7천만 달러</b>",
+    "연산 <b>20만 대</b>"
+   ],
+   "p3": "멕시코 아과스칼리엔테스 공장은 연산 20만 대 규모입니다. 빈패스트는 이곳을 중남미 시장 생산 거점으로 쓸 계획입니다.",
+   "bars": [
+    [
+     "인수가",
+     100,
+     "$370M"
+    ]
+   ],
+   "p4": "관세를 피한 현지 생산이 새 전략입니다. 공장 인수만큼 안전 인력 양성도 함께 가야 합니다."
+  },
+  {
+   "tag": "해외 · 정책",
+   "title": "미 하원, 중국산 자동차 판매 금지 법안 통과",
+   "p2": "미 하원이 12월 9일 중국산 자동차의 수입·제조·판매를 금지하는 법안을 만장일치 구두 표결로 통과시켰습니다.",
+   "stats": [
+    "시행 <b>2027년 1월 1일</b>",
+    "금지 기간 <b>2042년까지</b>"
+   ],
+   "p3": "법안은 중국·러시아·이란·북한산 차량과 커넥티드카 기술을 겨냥합니다. 상원 통과와 대통령 서명이 남아 있습니다.",
+   "bars": [
+    [
+     "금지 기간",
+     15,
+     "15년"
+    ]
+   ],
+   "p4": "아직 법이 아닙니다. 상원 문턱이 관건이고, 무역 갈등이 EV 시장에도 번지고 있습니다."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · Policy",
+   "title": "EV Prices May Fall Up to ₩4M as Tax-Credit Task Force Starts",
+   "p2": "On December 10, the government held the first meeting of its domestic production tax-credit task force. Industry wants ₩4 million per car; officials are weighing around ₩2.5 million.",
+   "stats": [
+    "Industry asks <b>₩4M</b>",
+    "Officials weigh <b>₩2.5M</b>"
+   ],
+   "p3": "Domestic brands' share of passenger EV sales fell from 69.0% in 2022 to 49.0% in January–October this year. Hyundai-Kia EV sales fell 51.3% in November from a month earlier.",
+   "bars": [
+    [
+     "Domestic share",
+     49,
+     "49.0%"
+    ]
+   ],
+   "p4": "Whether the credit reaches price tags depends on the enforcement decree. The benefit must reach buyers, not stop halfway."
+  },
+  {
+   "tag": "Korea · Market",
+   "title": "Porsche Korea EVs Overtake Combustion Cars for the First Time",
+   "p2": "In the first half of this year, pure EVs took 43% of Porsche Korea sales, passing combustion cars at 34% for the first time.",
+   "stats": [
+    "Pure EVs <b>43%</b>",
+    "Combustion <b>34%</b>"
+   ],
+   "p3": "The Cayenne Electric logged 626 new registrations in 48 days after launch. November registrations hit 1,050, a monthly record this year.",
+   "bars": [
+    [
+     "Pure EVs",
+     43,
+     "43%"
+    ],
+    [
+     "Combustion",
+     34,
+     "34%"
+    ]
+   ],
+   "p4": "Electrification is now mainstream even for premium brands. Performance and charging infrastructure must grow together."
+  },
+  {
+   "tag": "Korea · Policy",
+   "title": "Battery Leasing Puts the Ioniq 5 Near ₩27M",
+   "p2": "From January 2027, a two-year battery-leasing pilot covers 2,000 Korean EVs. Stripping out the roughly ₩20 million battery puts the Ioniq 5 near ₩27 million.",
+   "stats": [
+    "Pilot <b>2,000 cars</b>",
+    "Ioniq 5 <b>₩27M range</b>"
+   ],
+   "p3": "The 2027 EV subsidy covers 430,000 cars, up 130,000 from 300,000 this year. The lease fee is talked at around ₩200,000 a month.",
+   "bars": [
+    [
+     "Subsidy cars",
+     43,
+     "430,000"
+    ]
+   ],
+   "p4": "The battery is about 40% of an EV's price. If leasing takes hold, the upfront barrier falls sharply."
+  },
+  {
+   "tag": "Global · Market",
+   "title": "Global EV Sales Hit 2.26M in November, Led by Europe",
+   "p2": "Global EV sales reached 2.26 million in November, up 11% year on year and the highest monthly total of 2026. January–November deliveries totalled 19.9 million.",
+   "stats": [
+    "November <b>2.26M</b>",
+    "Year on year <b>+11%</b>"
+   ],
+   "p3": "Europe sold 550,000 EVs, up 34%. France surged 81% to almost 87,000, and Germany hit a yearly high above 132,000.",
+   "bars": [
+    [
+     "Europe",
+     34,
+     "+34%"
+    ],
+    [
+     "France",
+     81,
+     "+81%"
+    ]
+   ],
+   "p4": "China offsets weak domestic demand with exports. The contest now moves to price, charging and service."
+  },
+  {
+   "tag": "Global · Investment",
+   "title": "VinFast Buys Mexico Plant for $370 Million",
+   "p2": "VinFast agreed to buy the Nissan-Mercedes joint-venture plant COMPAS for about $370 million. Closing is targeted for the first quarter of 2027.",
+   "stats": [
+    "Price <b>$370M</b>",
+    "Capacity <b>200,000 / year</b>"
+   ],
+   "p3": "The Aguascalientes plant in Mexico can build 200,000 vehicles a year. VinFast plans to use it as a production base for Latin America.",
+   "bars": [
+    [
+     "Price",
+     100,
+     "$370M"
+    ]
+   ],
+   "p4": "Local production dodges tariffs — a new strategy. Workforce safety training must grow with the plant."
+  },
+  {
+   "tag": "Global · Policy",
+   "title": "US House Passes Bill to Ban Chinese Cars",
+   "p2": "On December 9, the US House passed a bill banning the import, manufacture and sale of Chinese cars by unanimous voice vote.",
+   "stats": [
+    "Starts <b>Jan 1, 2027</b>",
+    "Ban runs <b>to 2042</b>"
+   ],
+   "p3": "The bill targets vehicles and connected-car technology from China, Russia, Iran and North Korea. The Senate and the president's signature remain.",
+   "bars": [
+    [
+     "Ban length",
+     15,
+     "15 years"
+    ]
+   ],
+   "p4": "It is not law yet. The Senate is the hurdle, and trade friction is spreading into the EV market."
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "date": "2026-12-22",
+ "dateLabel": "2026년 12월 22일",
+ "sceneDir": "img/2026/20261222",
+ "panelScenes": true,
+ "faceX": [
+  [
+   0.17,
+   0.25,
+   0.33,
+   0.68
+  ],
+  [
+   0.17,
+   0.17,
+   0.4,
+   0.35
+  ],
+  [
+   0.325,
+   0.23,
+   0.4,
+   0.3
+  ],
+  [
+   0.3,
+   0.22,
+   0.36,
+   0.36
+  ],
+  [
+   0.15,
+   0.27,
+   0.42,
+   0.37
+  ],
+  [
+   0.2,
+   0.3,
+   0.4,
+   0.36
+  ]
+ ],
+ "sources": [
+  {
+   "name": "전기신문",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376318"
+  },
+  {
+   "name": "한국경제",
+   "url": "https://www.hankyung.com/article/202612211810i"
+  },
+  {
+   "name": "파이낸셜포스트",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307804"
+  },
+  {
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology"
+  },
+  {
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/reviews/819464/mercedes-amg-gt-electric-review/"
+  },
+  {
+   "name": "EV Powered",
+   "url": "https://evpowered.co.uk/news/jaguar-i-pace-recall-makes-90-percent-battery-limit-permanent-amid-fire-fears/"
+  }
+ ],
+ "ko": [
+  {
+   "tag": "국내 · CES 2027",
+   "title": "CES 2027, 완성차가 돌아왔다",
+   "p1": "CES 2027에 완성차가 대거 돌아옵니다. 무엇이 달라졌을까요?",
+   "p2": "내년 1월 6일 라스베이거스에서 열리는 CES 2027에는 2020년 이후 떠났던 포드가 복귀하고, 기아는 PBV PV5와 대형 PV7을 전시합니다.",
+   "stats": [
+    "전기차 전망 <b>+19.1%</b>",
+    "판매 <b>1,900만 대</b>"
+   ],
+   "p3": "삼정KPMG는 내년 글로벌 전기차 판매가 19.1% 늘어 1,900만 대에 이를 것으로 봤습니다. 웨이모 로보택시는 이미 라스베이거스에서 승객을 태우고 있습니다.",
+   "bars": [
+    [
+     "전기차 증가율",
+     100,
+     "19.1%"
+    ],
+    [
+     "자동차 증가율",
+     8,
+     "1.6%"
+    ]
+   ],
+   "p4": "전시의 중심은 신차만이 아닙니다. 전기차, 로보택시, AI 정의차량이 한 무대에서 경쟁하는 시대가 됐습니다."
+  },
+  {
+   "tag": "국내 · 배터리",
+   "title": "미국 배터리 시장, 2년 만에 반등",
+   "p1": "미국 배터리 시장이 반등한다는 전망이 나왔습니다. K배터리에 어떤 의미일까요?",
+   "p2": "유진투자증권은 내년 미국 전기차 판매량을 139만 대로 추정했습니다. 올해 118만 대보다 18% 늘며 2년간의 역성장에서 벗어나는 규모입니다.",
+   "stats": [
+    "미국 전기차 <b>139만 대</b>",
+    "증가율 <b>+18%</b>"
+   ],
+   "p3": "전기차 비중도 올해 7.1%에서 내년 8.2%로 다시 높아질 전망입니다. ESS 시장에서 중국 업체가 밀려난 공백도 K배터리가 메울 것으로 봤습니다.",
+   "bars": [
+    [
+     "올해",
+     85,
+     "118만 대"
+    ],
+    [
+     "내년 전망",
+     100,
+     "139만 대"
+    ]
+   ],
+   "p4": "반등 전망만으로 투자를 결정하면 안 됩니다. 실제 수주와 공장 가동률, 중국산 규제의 실행 여부를 함께 확인해야 합니다."
+  },
+  {
+   "tag": "국내 · 시장",
+   "title": "테슬라·중국 74.9%, 현대차의 반격",
+   "p1": "세계 전기차 시장의 4분의 3을 누가 차지하고 있을까요?",
+   "p2": "산업은행 보고서에 따르면 올해 1~9월 글로벌 전기차 판매에서 중국계 브랜드가 66.1%, 테슬라가 8.8%로 합산 74.9%를 차지했습니다.",
+   "stats": [
+    "중국계+테슬라 <b>74.9%</b>",
+    "수입차 국내 <b>46.0%</b>"
+   ],
+   "p3": "국내에서도 현대차·기아 점유율은 2022년 76.4%에서 지난 9월 52.1%로 낮아졌고, 수입 전기차는 46.0%까지 올랐습니다.",
+   "bars": [
+    [
+     "중국계 브랜드",
+     100,
+     "66.1%"
+    ],
+    [
+     "테슬라",
+     13,
+     "8.8%"
+    ],
+    [
+     "기타 브랜드",
+     38,
+     "25.1%"
+    ]
+   ],
+   "p4": "현대차그룹은 LFP 원가 절감, 엔비디아 협업과 자체 아트리아 AI, EREV 투입으로 맞섭니다. 원가와 자율주행, 두 가지를 동시에 잡아야 합니다."
+  },
+  {
+   "tag": "해외 · V2G",
+   "title": "영국, V2G 표준 의무화 추진",
+   "p1": "어떤 전기차든 어떤 충전기와도 통하게 하려는 영국의 제안을 보시죠.",
+   "p2": "영국 정부는 12월 21일, 전기차와 충전기에 ISO 15118-20 통신 표준을 의무화하는 방안을 공개 협의에 부쳤습니다.",
+   "stats": [
+    "표준 <b>ISO 15118-20</b>",
+    "협의 시작 <b>12월 21일</b>"
+   ],
+   "p3": "운전자가 승인한 업체에는 배터리 데이터를 무료로 실시간 공유하게 해, 차종과 충전기를 가리지 않고 스마트 충전과 V2G를 쓰게 하려는 것입니다.",
+   "bars": [
+    [
+     "차량-충전기",
+     100,
+     "표준화"
+    ],
+    [
+     "배터리 데이터",
+     80,
+     "무료 공유"
+    ]
+   ],
+   "p4": "아직 확정된 규정은 아닙니다. 다만 충전 표준과 데이터 접근권이 V2G 사업의 핵심 조건이 되고 있다는 신호입니다."
+  },
+  {
+   "tag": "해외 · 초급속 충전",
+   "title": "AMG 전기 GT, 600kW로 11분 충전",
+   "p1": "600kW 충전, 10에서 80%까지 11분. AMG 전기 GT 이야기입니다.",
+   "p2": "메르세데스-AMG GT 55 4도어 쿠페는 800V, 106kWh 배터리를 탑재하고 최대 600kW 충전을 지원합니다.",
+   "stats": [
+    "최대 충전 <b>600kW</b>",
+    "10~80% <b>11분</b>"
+   ],
+   "p3": "배터리를 미리 예열하면 10~80% 충전이 11분까지 가능합니다. EPA 기준 주행거리는 320마일, 약 515km입니다.",
+   "bars": [
+    [
+     "배터리 용량",
+     100,
+     "106kWh"
+    ],
+    [
+     "주행거리 EPA",
+     80,
+     "515km"
+    ]
+   ],
+   "p4": "문제는 충전기입니다. 미국에도 600kW 충전기가 아직 드뭅니다. 차량 성능만큼 충전 인프라가 따라와야 합니다."
+  },
+  {
+   "tag": "해외 · 배터리 안전",
+   "title": "재규어 I-Pace, 90% 제한 영구화",
+   "p1": "임시 조치였던 충전 제한이 영구 조치가 됐습니다. 재규어 I-Pace입니다.",
+   "p2": "영국에서 2019~2021년식 I-Pace 약 17,700대는 고전압 배터리 열 과부하 위험으로 최대 충전량이 90%로 제한됩니다.",
+   "stats": [
+    "대상 <b>약 17,700대</b>",
+    "충전 제한 <b>90%</b>"
+   ],
+   "p3": "주행거리는 최대 약 40km 줄어듭니다. 업데이트 후 계기판은 90%를 가득 찬 상태로 표시하고, 고주행 차량은 80%까지 낮아질 수 있습니다.",
+   "bars": [
+    [
+     "기존 최대 충전",
+     100,
+     "100%"
+    ],
+    [
+     "제한 후",
+     90,
+     "90%"
+    ],
+    [
+     "고주행 차량",
+     80,
+     "80%"
+    ]
+   ],
+   "p4": "안전 조치는 필요하지만, 산 차의 성능이 줄어드는 만큼 보상과 설명도 함께 따라야 합니다. 리콜 대상인지 VIN으로 확인하세요."
+  }
+ ],
+ "en": [
+  {
+   "tag": "Korea · CES 2027",
+   "title": "CES 2027: Automakers Are Back",
+   "p1": "Automakers are returning to CES 2027 in force. What changed?",
+   "p2": "At CES 2027, opening January 6 in Las Vegas, Ford returns after leaving in 2020, and Kia will show its PBV PV5 and the larger PV7.",
+   "stats": [
+    "EV outlook <b>+19.1%</b>",
+    "Sales <b>19M</b>"
+   ],
+   "p3": "Samjong KPMG expects global EV sales to rise 19.1% next year to 19 million. Waymo robotaxis are already carrying passengers in Las Vegas.",
+   "bars": [
+    [
+     "Global EV",
+     100,
+     "19.1%"
+    ],
+    [
+     "Global auto",
+     8,
+     "1.6%"
+    ]
+   ],
+   "p4": "The show is no longer just about new cars. EVs, robotaxis and AI-defined vehicles now compete on one stage."
+  },
+  {
+   "tag": "Korea · Battery",
+   "title": "US Battery Market Rebounds\nAfter Two Years",
+   "p1": "The US battery market is forecast to rebound. What does it mean for K-battery?",
+   "p2": "Eugene Investment estimates US EV sales at 1.39 million next year, up 18% from 1.18 million this year and ending two years of decline.",
+   "stats": [
+    "US EVs <b>1.39M</b>",
+    "Growth <b>+18%</b>"
+   ],
+   "p3": "The EV share of US sales is seen rising from 7.1% to 8.2%. Korean makers may also fill the ESS gap left by Chinese suppliers.",
+   "bars": [
+    [
+     "This year",
+     85,
+     "1.18M"
+    ],
+    [
+     "Next year",
+     100,
+     "1.39M"
+    ]
+   ],
+   "p4": "A rebound forecast alone is not an investment case. Check real orders, plant utilization and how Chinese-battery rules are enforced."
+  },
+  {
+   "tag": "Korea · Market",
+   "title": "Tesla and China Hold 74.9%;\nHyundai Fights Back",
+   "p1": "Who holds three quarters of the global EV market?",
+   "p2": "A Korea Development Bank report puts Chinese brands at 66.1% and Tesla at 8.8% of global EV sales in January to September, 74.9% combined.",
+   "stats": [
+    "China + Tesla <b>74.9%</b>",
+    "Imports in Korea <b>46.0%</b>"
+   ],
+   "p3": "At home, Hyundai and Kia fell from 76.4% in 2022 to 52.1% this September, while imported EVs rose to 46.0%.",
+   "bars": [
+    [
+     "Chinese brands",
+     100,
+     "66.1%"
+    ],
+    [
+     "Tesla",
+     13,
+     "8.8%"
+    ],
+    [
+     "Other brands",
+     38,
+     "25.1%"
+    ]
+   ],
+   "p4": "Hyundai Motor Group answers with LFP cost cuts, Nvidia collaboration plus its own Atria AI, and EREVs. It must win on cost and autonomy together."
+  },
+  {
+   "tag": "Global · V2G",
+   "title": "UK Moves to Mandate\nV2G Standard",
+   "p1": "The UK wants any EV to work with any charger. Here is the proposal.",
+   "p2": "On December 21, the UK government opened consultation on mandating the ISO 15118-20 communication standard in EVs and charge points.",
+   "stats": [
+    "Standard <b>ISO 15118-20</b>",
+    "Consultation <b>Dec 21</b>"
+   ],
+   "p3": "Drivers could share battery data free and in real time with authorised firms, enabling smart charging and V2G across any vehicle-charger pairing.",
+   "bars": [
+    [
+     "Vehicle-charger",
+     100,
+     "Standard"
+    ],
+    [
+     "Battery data",
+     80,
+     "Free sharing"
+    ]
+   ],
+   "p4": "This is not yet a final rule. But charging standards and data access are becoming core conditions for the V2G business."
+  },
+  {
+   "tag": "Global · Fast Charging",
+   "title": "AMG Electric GT:\n600 kW, 11-Minute Charge",
+   "p1": "600 kW charging, 10 to 80 percent in 11 minutes: the AMG electric GT.",
+   "p2": "The Mercedes-AMG GT 55 4-Door Coupe uses an 800V, 106 kWh battery and supports charging at up to 600 kW.",
+   "stats": [
+    "Peak charging <b>600 kW</b>",
+    "10-80% <b>11 min</b>"
+   ],
+   "p3": "With the battery preheated, a 10 to 80 percent charge can take as little as 11 minutes. EPA range is 320 miles, about 515 km.",
+   "bars": [
+    [
+     "Battery capacity",
+     100,
+     "106 kWh"
+    ],
+    [
+     "EPA range",
+     80,
+     "515 km"
+    ]
+   ],
+   "p4": "The charger is the bottleneck. Even in the US, 600 kW chargers are still rare. Infrastructure must catch up with the car."
+  },
+  {
+   "tag": "Global · Battery Safety",
+   "title": "Jaguar I-Pace 90% Limit\nBecomes Permanent",
+   "p1": "A temporary charging limit has become permanent. This is the Jaguar I-Pace.",
+   "p2": "About 17,700 UK I-Pace cars built from 2019 to 2021 will be capped at 90% charge over high-voltage battery thermal overload risk.",
+   "stats": [
+    "Affected <b>~17,700</b>",
+    "Charge cap <b>90%</b>"
+   ],
+   "p3": "Range falls by up to about 40 km. After the update the display shows 90% as full, and high-mileage cars may drop to 80%.",
+   "bars": [
+    [
+     "Original max",
+     100,
+     "100%"
+    ],
+    [
+     "After cap",
+     90,
+     "90%"
+    ],
+    [
+     "High-mileage",
+     80,
+     "80%"
+    ]
+   ],
+   "p4": "Safety action is necessary, but owners losing bought performance deserve explanation and compensation. Check recall status by VIN."
+  }
+ ]
+}
