@@ -137,9 +137,9 @@ h2.lang{font-size:20px;font-weight:900;margin:34px 2px 4px;letter-spacing:-.02em
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="wrap" id="wrap" style="visibility:hidden">
   <div class="date-line">
-    <div class="d" id="dateTitle">2026년 12월 10일 · EV 뉴스 만화</div>
+    <div class="d" id="dateTitle">EV 뉴스 만화 불러오는 중…</div>
     <div class="s">국내 3 + 해외 3 · 한국어 6편 / English 6</div>
   </div>
 
@@ -304,7 +304,7 @@ fetch("data/days.json?ts="+Date.now()).then(function(r){return r.json()}).then(f
     if(hd)initial=hd;
   }
   dateSelect.value=initial.date;
-  loadDay(initial.date).then(function(){
+  loadDay(initial.date).then(function(){document.getElementById("wrap").style.visibility="visible";
     if(hashMatch){var t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}
   });
 });
